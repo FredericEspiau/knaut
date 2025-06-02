@@ -1,0 +1,3308 @@
+{
+  "language": "French",
+  "segments": [
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 5.04,
+      "id": 0,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 0.16,
+      "temperature": 0.0,
+      "text": " Lidl, r\u00e9\u00e9lu encore et encore, meilleure cha\u00eene de magasin de l'ann\u00e9e dans la cat\u00e9gorie supermarch\u00e9.",
+      "tokens": [
+        50373, 441, 327, 75, 11, 3960, 526, 2781, 10122, 1030, 10122, 11, 25039,
+        540, 28036, 368, 2258, 296, 259, 368, 287, 6, 36533, 2680, 635, 3857,
+        9095, 17473, 1687, 76, 1178, 526, 13, 50617
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 7.1000000000000005,
+      "id": 1,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 5.36,
+      "temperature": 0.0,
+      "text": " Vous avez un nouveau message.",
+      "tokens": [50633, 10802, 11766, 517, 23326, 3636, 13, 50720]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 9.18,
+      "id": 2,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 7.26,
+      "temperature": 0.0,
+      "text": " Je ne vais pas tromper ? Faut que je vous dise, c'est chaud l\u00e0.",
+      "tokens": [
+        50728, 2588, 408, 9369, 1736, 504, 298, 610, 2506, 479, 1375, 631, 1506,
+        2630, 3814, 11, 269, 6, 377, 46548, 3684, 13, 50824
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 13.0,
+      "id": 3,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 9.36,
+      "temperature": 0.0,
+      "text": " En ce moment, chez Lidl, le pain sportif \u00e9lu saveur de l'ann\u00e9e est \u00e0 1,89\u20ac.",
+      "tokens": [
+        50833, 2193, 1769, 1623, 11, 17855, 441, 327, 75, 11, 476, 1822, 7282,
+        351, 1136, 2781, 3155, 374, 368, 287, 6, 36533, 871, 1531, 502, 11,
+        21115, 28197, 13, 51015
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 13.76,
+      "id": 4,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 13.280000000000001,
+      "temperature": 0.0,
+      "text": " On est mal.",
+      "tokens": [51029, 1282, 871, 2806, 13, 51053]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 16.2,
+      "id": 5,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 14.3,
+      "temperature": 0.0,
+      "text": " 1,89\u20ac ? Pince \u00e7a alors.",
+      "tokens": [
+        51080, 502, 11, 21115, 28197, 2506, 430, 1236, 2788, 11246, 13, 51175
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 19.740000000000002,
+      "id": 6,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 16.36,
+      "temperature": 0.0,
+      "text": " Lidl est vraiment le moins cher et vous le prouve sur lidletsmoinschers.fr.",
+      "tokens": [
+        51183, 441, 327, 75, 871, 8322, 476, 13099, 12085, 1030, 2630, 476, 582,
+        8162, 1022, 10252, 75, 1385, 3280, 1292, 339, 433, 13, 5779, 13, 51352
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 24.54,
+      "id": 7,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 20.06,
+      "temperature": 0.0,
+      "text": " 315 grammes, 6 euros le kilo, cuits sur place dans les supermarch\u00e9s disposant d'un point chaud.",
+      "tokens": [
+        51368, 805, 5211, 17570, 279, 11, 1386, 14160, 476, 21112, 11, 2702,
+        1208, 1022, 1081, 2680, 1512, 1687, 76, 1178, 2191, 15885, 394, 274, 6,
+        409, 935, 46548, 13, 51592
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 26.26,
+      "id": 8,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 24.740000000000002,
+      "temperature": 0.0,
+      "text": " Offre valable jusqu'au 4 juin.",
+      "tokens": [
+        51602, 6318, 265, 1323, 712, 20340, 6, 1459, 1017, 3649, 259, 13, 51678
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 28.18,
+      "id": 9,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 26.400000000000002,
+      "temperature": 0.0,
+      "text": " Plus d'informations sur lidl.fr.",
+      "tokens": [
+        51685, 7721, 274, 6, 37811, 763, 1022, 10252, 75, 13, 5779, 13, 51774
+      ]
+    },
+    {
+      "avg_logprob": -0.14403483257201558,
+      "compression_ratio": 1.5748663101604279,
+      "end": 29.96,
+      "id": 10,
+      "no_speech_prob": 1.2912224241212744e-11,
+      "seek": 0,
+      "start": 28.18,
+      "temperature": 0.0,
+      "text": " Pour votre sant\u00e9, bougez plus.",
+      "tokens": [51774, 8732, 10087, 30068, 11, 15345, 432, 89, 1804, 13, 51863]
+    },
+    {
+      "avg_logprob": -0.1528494525963152,
+      "compression_ratio": 1.565217391304348,
+      "end": 31.74,
+      "id": 11,
+      "no_speech_prob": 3.053216013348958e-11,
+      "seek": 3000,
+      "start": 30.0,
+      "temperature": 0.0,
+      "text": " France Inter",
+      "tokens": [50365, 6190, 5751, 50452]
+    },
+    {
+      "avg_logprob": -0.1528494525963152,
+      "compression_ratio": 1.565217391304348,
+      "end": 36.42,
+      "id": 12,
+      "no_speech_prob": 3.053216013348958e-11,
+      "seek": 3000,
+      "start": 31.74,
+      "temperature": 0.0,
+      "text": " Et nous restons en Seine-Maritime pour l'instant.",
+      "tokens": [
+        50452, 3790, 4666, 1472, 892, 465, 1100, 533, 12, 16639, 33228, 2016,
+        287, 6, 48142, 13, 50686
+      ]
+    },
+    {
+      "avg_logprob": -0.1528494525963152,
+      "compression_ratio": 1.565217391304348,
+      "end": 39.24,
+      "id": 13,
+      "no_speech_prob": 3.053216013348958e-11,
+      "seek": 3000,
+      "start": 36.56,
+      "temperature": 0.0,
+      "text": " Voici Nicolas Stoufflet sur France Inter, le jeu des 1000 euros.",
+      "tokens": [
+        50693, 7518, 8787, 38268, 745, 263, 602, 2631, 1022, 6190, 5751, 11,
+        476, 16748, 730, 9714, 14160, 13, 50827
+      ]
+    },
+    {
+      "avg_logprob": -0.1528494525963152,
+      "compression_ratio": 1.565217391304348,
+      "end": 43.5,
+      "id": 14,
+      "no_speech_prob": 3.053216013348958e-11,
+      "seek": 3000,
+      "start": 41.76,
+      "temperature": 0.0,
+      "text": " Chers amis, bonjour !",
+      "tokens": [50953, 761, 433, 32929, 11, 4428, 8696, 2298, 51040]
+    },
+    {
+      "avg_logprob": -0.1528494525963152,
+      "compression_ratio": 1.565217391304348,
+      "end": 49.5,
+      "id": 15,
+      "no_speech_prob": 3.053216013348958e-11,
+      "seek": 3000,
+      "start": 43.5,
+      "temperature": 0.0,
+      "text": " Dernier jour pour nous \u00e0 Anfreville, la Mivoie, c'est le nom de la commune qui se trouve en Seine-Maritime,",
+      "tokens": [
+        51040, 413, 1248, 811, 2827, 2016, 4666, 1531, 1107, 19325, 8386, 11,
+        635, 376, 6340, 414, 11, 269, 6, 377, 476, 5369, 368, 635, 1199, 68,
+        1956, 369, 19359, 465, 1100, 533, 12, 16639, 33228, 11, 51340
+      ]
+    },
+    {
+      "avg_logprob": -0.1528494525963152,
+      "compression_ratio": 1.565217391304348,
+      "end": 55.0,
+      "id": 16,
+      "no_speech_prob": 3.053216013348958e-11,
+      "seek": 3000,
+      "start": 49.7,
+      "temperature": 0.0,
+      "text": " juste \u00e0 c\u00f4t\u00e9 de Rouen, au sud imm\u00e9diat de Rouen, et sur les bords de la Seine, sur les deux rives en fait,",
+      "tokens": [
+        51350, 13016, 1531, 18437, 368, 28392, 268, 11, 1609, 3707, 3397, 526,
+        4504, 267, 368, 28392, 268, 11, 1030, 1022, 1512, 272, 5703, 368, 635,
+        1100, 533, 11, 1022, 1512, 8208, 367, 1539, 465, 3887, 11, 51615
+      ]
+    },
+    {
+      "avg_logprob": -0.1528494525963152,
+      "compression_ratio": 1.565217391304348,
+      "end": 59.3,
+      "id": 17,
+      "no_speech_prob": 3.053216013348958e-11,
+      "seek": 3000,
+      "start": 55.16,
+      "temperature": 0.0,
+      "text": " m\u00eame si en r\u00e9alit\u00e9 les 3300 habitants habitent rive droite.",
+      "tokens": [
+        51623, 5698, 1511, 465, 35677, 1512, 11816, 628, 7164, 1719, 7164, 317,
+        367, 488, 37321, 13, 51830
+      ]
+    },
+    {
+      "avg_logprob": -0.14232333082901805,
+      "compression_ratio": 1.41875,
+      "end": 67.24,
+      "id": 18,
+      "no_speech_prob": 3.81256345938219e-11,
+      "seek": 5930,
+      "start": 59.3,
+      "temperature": 0.0,
+      "text": " Dans cette commune de la m\u00e9tropole de Rouen-Normandie, un festival des cultures urbaines se d\u00e9roule chaque ann\u00e9e sur les quais de Seine.",
+      "tokens": [
+        50365, 16897, 5550, 1199, 68, 368, 635, 20275, 1513, 4812, 368, 28392,
+        268, 12, 45, 687, 474, 414, 11, 517, 12091, 730, 12951, 4038, 65, 19295,
+        369, 2795, 13122, 306, 18920, 30488, 1022, 1512, 44075, 368, 1100, 533,
+        13, 50762
+      ]
+    },
+    {
+      "avg_logprob": -0.14232333082901805,
+      "compression_ratio": 1.41875,
+      "end": 69.1,
+      "id": 19,
+      "no_speech_prob": 3.81256345938219e-11,
+      "seek": 5930,
+      "start": 67.66,
+      "temperature": 0.0,
+      "text": " Et son nom, c'est Tous au Quai.",
+      "tokens": [
+        50783, 3790, 1872, 5369, 11, 269, 6, 377, 47277, 1609, 2326, 1301, 13,
+        50855
+      ]
+    },
+    {
+      "avg_logprob": -0.14232333082901805,
+      "compression_ratio": 1.41875,
+      "end": 71.89999999999999,
+      "id": 20,
+      "no_speech_prob": 3.81256345938219e-11,
+      "seek": 5930,
+      "start": 69.17999999999999,
+      "temperature": 0.0,
+      "text": " D'ailleurs, Tous au Quai, r\u00e9f\u00e9rence au Quai de Seine.",
+      "tokens": [
+        50859, 413, 6, 19400, 11, 47277, 1609, 2326, 1301, 11, 30170, 41635,
+        1609, 2326, 1301, 368, 1100, 533, 13, 50995
+      ]
+    },
+    {
+      "avg_logprob": -0.09835555519856198,
+      "compression_ratio": 1.501639344262295,
+      "end": 77.26,
+      "id": 21,
+      "no_speech_prob": 2.6555650040060996e-11,
+      "seek": 7190,
+      "start": 71.9,
+      "temperature": 0.0,
+      "text": " Il invite le public \u00e0 d\u00e9ambuler sur ses quais pour admirer des artistes graffeurs \u00e0 l'\u0153uvre.",
+      "tokens": [
+        50365, 4416, 7980, 476, 1908, 1531, 2795, 2173, 26318, 1022, 5385,
+        44075, 2016, 48252, 260, 730, 5748, 279, 1295, 16349, 2156, 1531, 287,
+        6, 34073, 34171, 13, 50633
+      ]
+    },
+    {
+      "avg_logprob": -0.09835555519856198,
+      "compression_ratio": 1.501639344262295,
+      "end": 81.02000000000001,
+      "id": 22,
+      "no_speech_prob": 2.6555650040060996e-11,
+      "seek": 7190,
+      "start": 77.7,
+      "temperature": 0.0,
+      "text": " Pendant deux jours, il peigne des fresques \u00e0 th\u00e8me.",
+      "tokens": [
+        50655, 38048, 394, 8208, 20724, 11, 1930, 520, 26341, 730, 25235, 7519,
+        1531, 258, 8433, 13, 50821
+      ]
+    },
+    {
+      "avg_logprob": -0.09835555519856198,
+      "compression_ratio": 1.501639344262295,
+      "end": 88.18,
+      "id": 23,
+      "no_speech_prob": 2.6555650040060996e-11,
+      "seek": 7190,
+      "start": 81.52000000000001,
+      "temperature": 0.0,
+      "text": " En fonction des ann\u00e9es, il y a des th\u00e8mes diff\u00e9rents sur les grands murs d'enceinte d'une entreprise historique bas\u00e9e \u00e0 Anfreville-la Mivoie.",
+      "tokens": [
+        50846, 2193, 20172, 730, 21203, 11, 1930, 288, 257, 730, 258, 27164,
+        33948, 1022, 1512, 33298, 275, 2156, 274, 6, 655, 12401, 274, 6, 2613,
+        3962, 8900, 4058, 1925, 987, 3856, 1531, 1107, 19325, 8386, 12, 875,
+        376, 6340, 414, 13, 51179
+      ]
+    },
+    {
+      "avg_logprob": -0.09835555519856198,
+      "compression_ratio": 1.501639344262295,
+      "end": 91.64000000000001,
+      "id": 24,
+      "no_speech_prob": 2.6555650040060996e-11,
+      "seek": 7190,
+      "start": 88.5,
+      "temperature": 0.0,
+      "text": " Autour du graphe se greffent d'autres activit\u00e9s.",
+      "tokens": [
+        51195, 6049, 396, 1581, 1295, 79, 675, 369, 6066, 602, 317, 274, 6,
+        16752, 2430, 16637, 13, 51352
+      ]
+    },
+    {
+      "avg_logprob": -0.09835555519856198,
+      "compression_ratio": 1.501639344262295,
+      "end": 98.02000000000001,
+      "id": 25,
+      "no_speech_prob": 2.6555650040060996e-11,
+      "seek": 7190,
+      "start": 92.04,
+      "temperature": 0.0,
+      "text": " Une sc\u00e8ne musicale, des ateliers, des jeux, une terrasse \u00e9ph\u00e9m\u00e8re, une battle de breakdowns et de hip-hop.",
+      "tokens": [
+        51372, 16701, 42424, 9165, 68, 11, 730, 412, 338, 4890, 11, 730, 35093,
+        11, 2251, 1796, 3906, 405, 1136, 950, 4011, 4212, 11, 2251, 4635, 368,
+        18188, 82, 1030, 368, 8103, 12, 9050, 13, 51671
+      ]
+    },
+    {
+      "avg_logprob": -0.06267272023593679,
+      "compression_ratio": 1.6200716845878136,
+      "end": 102.1,
+      "id": 26,
+      "no_speech_prob": 3.713727242393716e-11,
+      "seek": 9802,
+      "start": 98.02,
+      "temperature": 0.0,
+      "text": " Tout cela est gratuit, il faut le pr\u00e9ciser, et \u00e7a se d\u00e9roule \u00e0 la fin du mois de juin.",
+      "tokens": [
+        50365, 20453, 15437, 871, 38342, 11, 1930, 8487, 476, 23107, 6694, 11,
+        1030, 2788, 369, 2795, 13122, 306, 1531, 635, 962, 1581, 19230, 368,
+        3649, 259, 13, 50569
+      ]
+    },
+    {
+      "avg_logprob": -0.06267272023593679,
+      "compression_ratio": 1.6200716845878136,
+      "end": 106.14,
+      "id": 27,
+      "no_speech_prob": 3.713727242393716e-11,
+      "seek": 9802,
+      "start": 102.53999999999999,
+      "temperature": 0.0,
+      "text": " Cette ann\u00e9e, ce sera les 28 et les 29 juin.",
+      "tokens": [
+        50591, 25556, 30488, 11, 1769, 15021, 1512, 7562, 1030, 1512, 9413,
+        3649, 259, 13, 50771
+      ]
+    },
+    {
+      "avg_logprob": -0.06267272023593679,
+      "compression_ratio": 1.6200716845878136,
+      "end": 110.22,
+      "id": 28,
+      "no_speech_prob": 3.713727242393716e-11,
+      "seek": 9802,
+      "start": 106.25999999999999,
+      "temperature": 0.0,
+      "text": " Il y aura des graffeurs, des artistes hommes et femmes.",
+      "tokens": [
+        50777, 4416, 288, 18355, 730, 1295, 16349, 2156, 11, 730, 5748, 279,
+        34795, 1030, 27997, 13, 50975
+      ]
+    },
+    {
+      "avg_logprob": -0.06267272023593679,
+      "compression_ratio": 1.6200716845878136,
+      "end": 115.34,
+      "id": 29,
+      "no_speech_prob": 3.713727242393716e-11,
+      "seek": 9802,
+      "start": 110.61999999999999,
+      "temperature": 0.0,
+      "text": " Les fresques peintes sur les murs de cette entreprise sont conserv\u00e9es au fil des \u00e9ditions.",
+      "tokens": [
+        50995, 6965, 25235, 7519, 520, 686, 279, 1022, 1512, 275, 2156, 368,
+        5550, 3962, 8900, 4900, 9704, 6836, 1609, 1387, 730, 1136, 67, 2451, 13,
+        51231
+      ]
+    },
+    {
+      "avg_logprob": -0.06267272023593679,
+      "compression_ratio": 1.6200716845878136,
+      "end": 119.52,
+      "id": 30,
+      "no_speech_prob": 3.713727242393716e-11,
+      "seek": 9802,
+      "start": 115.89999999999999,
+      "temperature": 0.0,
+      "text": " Et c'est une attraction en permanence pour les promeneurs sur les quais,",
+      "tokens": [
+        51259, 3790, 269, 6, 377, 2251, 17672, 465, 8105, 655, 2016, 1512, 2234,
+        1450, 2156, 1022, 1512, 44075, 11, 51440
+      ]
+    },
+    {
+      "avg_logprob": -0.06267272023593679,
+      "compression_ratio": 1.6200716845878136,
+      "end": 126.08,
+      "id": 31,
+      "no_speech_prob": 3.713727242393716e-11,
+      "seek": 9802,
+      "start": 119.66,
+      "temperature": 0.0,
+      "text": " pour les personnes qui profitent d'une croisi\u00e8re, sur les bateaux de croisi\u00e8re sur la Seine.",
+      "tokens": [
+        51447, 2016, 1512, 16246, 1956, 7475, 317, 274, 6, 2613, 4848, 8021,
+        4212, 11, 1022, 1512, 37936, 7511, 368, 4848, 8021, 4212, 1022, 635,
+        1100, 533, 13, 51768
+      ]
+    },
+    {
+      "avg_logprob": -0.13819923916378538,
+      "compression_ratio": 1.5154185022026432,
+      "end": 132.06,
+      "id": 32,
+      "no_speech_prob": 3.479596472066859e-11,
+      "seek": 12608,
+      "start": 126.08,
+      "temperature": 0.0,
+      "text": " Pas de comp\u00e9tition ici, mais une performance solidaire pour nos candidates du jeu.",
+      "tokens": [
+        50365, 14199, 368, 715, 4051, 849, 11575, 11, 2420, 2251, 3389, 1404,
+        2887, 621, 2016, 3269, 11255, 1581, 16748, 13, 50664
+      ]
+    },
+    {
+      "avg_logprob": -0.13819923916378538,
+      "compression_ratio": 1.5154185022026432,
+      "end": 137.74,
+      "id": 33,
+      "no_speech_prob": 3.479596472066859e-11,
+      "seek": 12608,
+      "start": 132.66,
+      "temperature": 0.0,
+      "text": " Nous allons accueillir, et nous accueillons directement d'ailleurs, Mathilde Quetta et Aur\u00e9lie Quenet.",
+      "tokens": [
+        50694, 15343, 34405, 1317, 622, 373, 347, 11, 1030, 4666, 1317, 622,
+        373, 892, 37297, 274, 6, 19400, 11, 15776, 15956, 2326, 16593, 1030,
+        26945, 526, 6302, 2326, 268, 302, 13, 50948
+      ]
+    },
+    {
+      "avg_logprob": -0.13819923916378538,
+      "compression_ratio": 1.5154185022026432,
+      "end": 143.74,
+      "id": 34,
+      "no_speech_prob": 3.479596472066859e-11,
+      "seek": 12608,
+      "start": 142.56,
+      "temperature": 0.0,
+      "text": " Bonjour Mathilde.",
+      "tokens": [51189, 25431, 15776, 15956, 13, 51248]
+    },
+    {
+      "avg_logprob": -0.13819923916378538,
+      "compression_ratio": 1.5154185022026432,
+      "end": 144.68,
+      "id": 35,
+      "no_speech_prob": 3.479596472066859e-11,
+      "seek": 12608,
+      "start": 144.02,
+      "temperature": 0.0,
+      "text": " Bonjour Nicolas.",
+      "tokens": [51262, 25431, 38268, 13, 51295]
+    },
+    {
+      "avg_logprob": -0.13819923916378538,
+      "compression_ratio": 1.5154185022026432,
+      "end": 146.7,
+      "id": 36,
+      "no_speech_prob": 3.479596472066859e-11,
+      "seek": 12608,
+      "start": 144.94,
+      "temperature": 0.0,
+      "text": " La reine Mathilde, c'est vous alors ?",
+      "tokens": [
+        51308, 2369, 319, 533, 15776, 15956, 11, 269, 6, 377, 2630, 11246, 2506,
+        51396
+      ]
+    },
+    {
+      "avg_logprob": -0.13819923916378538,
+      "compression_ratio": 1.5154185022026432,
+      "end": 147.07999999999998,
+      "id": 37,
+      "no_speech_prob": 3.479596472066859e-11,
+      "seek": 12608,
+      "start": 146.7,
+      "temperature": 0.0,
+      "text": " Presque.",
+      "tokens": [51396, 2718, 1077, 13, 51415]
+    },
+    {
+      "avg_logprob": -0.13819923916378538,
+      "compression_ratio": 1.5154185022026432,
+      "end": 151.82,
+      "id": 38,
+      "no_speech_prob": 3.479596472066859e-11,
+      "seek": 12608,
+      "start": 147.62,
+      "temperature": 0.0,
+      "text": " Vous habitez Petit-Covilly, vous exercez une activit\u00e9 m\u00e9dicale Mathilde.",
+      "tokens": [
+        51442, 10802, 3025, 32049, 10472, 270, 12, 34, 5179, 6917, 11, 2630,
+        454, 260, 384, 89, 2251, 2430, 5066, 16978, 804, 68, 15776, 15956, 13,
+        51652
+      ]
+    },
+    {
+      "avg_logprob": -0.07862649052779867,
+      "compression_ratio": 1.6838709677419355,
+      "end": 155.88,
+      "id": 39,
+      "no_speech_prob": 2.8944194263580414e-11,
+      "seek": 15182,
+      "start": 151.82,
+      "temperature": 0.0,
+      "text": " Oui, je suis m\u00e9decin de la douleur \u00e0 Rouen, \u00e0 la clinique Saint-Hilaire.",
+      "tokens": [
+        50365, 14005, 11, 1506, 7624, 13191, 1479, 20021, 368, 635, 2482, 306,
+        374, 1531, 28392, 268, 11, 1531, 635, 5538, 1925, 12902, 12, 39, 7371,
+        621, 13, 50568
+      ]
+    },
+    {
+      "avg_logprob": -0.07862649052779867,
+      "compression_ratio": 1.6838709677419355,
+      "end": 158.79999999999998,
+      "id": 40,
+      "no_speech_prob": 2.8944194263580414e-11,
+      "seek": 15182,
+      "start": 156.14,
+      "temperature": 0.0,
+      "text": " Il y a un nom pour le m\u00e9tier de m\u00e9decin de la douleur ?",
+      "tokens": [
+        50581, 4416, 288, 257, 517, 5369, 2016, 476, 20275, 811, 368, 13191,
+        1479, 20021, 368, 635, 2482, 306, 374, 2506, 50714
+      ]
+    },
+    {
+      "avg_logprob": -0.07862649052779867,
+      "compression_ratio": 1.6838709677419355,
+      "end": 162.23999999999998,
+      "id": 41,
+      "no_speech_prob": 2.8944194263580414e-11,
+      "seek": 15182,
+      "start": 158.79999999999998,
+      "temperature": 0.0,
+      "text": " Oui, on peut dire algologue si on veut se la jouer.",
+      "tokens": [
+        50714, 14005, 11, 322, 5977, 1264, 3501, 42298, 1511, 322, 14873, 369,
+        635, 30823, 13, 50886
+      ]
+    },
+    {
+      "avg_logprob": -0.07862649052779867,
+      "compression_ratio": 1.6838709677419355,
+      "end": 167.42,
+      "id": 42,
+      "no_speech_prob": 2.8944194263580414e-11,
+      "seek": 15182,
+      "start": 162.42,
+      "temperature": 0.0,
+      "text": " Se la jouer un peu, les questions du jeu, comment appellent-on un m\u00e9decin sp\u00e9cialiste de la douleur ?",
+      "tokens": [
+        50895, 1100, 635, 30823, 517, 5604, 11, 1512, 1651, 1581, 16748, 11,
+        2871, 724, 898, 317, 12, 266, 517, 13191, 1479, 20021, 34141, 8375, 368,
+        635, 2482, 306, 374, 2506, 51145
+      ]
+    },
+    {
+      "avg_logprob": -0.07862649052779867,
+      "compression_ratio": 1.6838709677419355,
+      "end": 170.72,
+      "id": 43,
+      "no_speech_prob": 2.8944194263580414e-11,
+      "seek": 15182,
+      "start": 167.42,
+      "temperature": 0.0,
+      "text": " En fait, c'est une discipline qui en couvre beaucoup d'autres finalement, Mathilde.",
+      "tokens": [
+        51145, 2193, 3887, 11, 269, 6, 377, 2251, 13635, 1956, 465, 1384, 34869,
+        8796, 274, 6, 16752, 28623, 11, 15776, 15956, 13, 51310
+      ]
+    },
+    {
+      "avg_logprob": -0.07862649052779867,
+      "compression_ratio": 1.6838709677419355,
+      "end": 174.74,
+      "id": 44,
+      "no_speech_prob": 2.8944194263580414e-11,
+      "seek": 15182,
+      "start": 170.9,
+      "temperature": 0.0,
+      "text": " Oui, \u00e7a concerne pas mal de patients parce qu'il y a plein de douleurs diff\u00e9rentes,",
+      "tokens": [
+        51319, 14005, 11, 2788, 16311, 716, 1736, 2806, 368, 4209, 6992, 421, 6,
+        388, 288, 257, 21088, 368, 2482, 306, 2156, 35438, 11, 51511
+      ]
+    },
+    {
+      "avg_logprob": -0.07862649052779867,
+      "compression_ratio": 1.6838709677419355,
+      "end": 177.34,
+      "id": 45,
+      "no_speech_prob": 2.8944194263580414e-11,
+      "seek": 15182,
+      "start": 175.0,
+      "temperature": 0.0,
+      "text": " donc c'est tr\u00e8s vari\u00e9 comme activit\u00e9 et tr\u00e8s int\u00e9ressant.",
+      "tokens": [
+        51524, 5926, 269, 6, 377, 5732, 3034, 526, 5173, 2430, 5066, 1030, 5732,
+        34358, 13, 51641
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 181.76,
+      "id": 46,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 177.34,
+      "temperature": 0.0,
+      "text": " Donc les patients qui viennent ou les patientes qui viennent vous disent \u00ab j'ai mal \u00e0 tel endroit \u00bb",
+      "tokens": [
+        50365, 7477, 1512, 4209, 1956, 44458, 2820, 1512, 4537, 279, 1956,
+        44458, 2630, 37313, 4657, 361, 6, 1301, 2806, 1531, 15284, 47390, 8793,
+        50586
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 184.3,
+      "id": 47,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 181.76,
+      "temperature": 0.0,
+      "text": " et vous remontez un petit peu les choses ?",
+      "tokens": [
+        50586, 1030, 2630, 890, 896, 4371, 517, 9686, 5604, 1512, 14488, 2506,
+        50713
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 188.7,
+      "id": 48,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 184.3,
+      "temperature": 0.0,
+      "text": " Exactement, on fait un petit peu l'historique et puis on essaye de comprendre mieux les raisons de la douleur",
+      "tokens": [
+        50713, 7199, 1712, 11, 322, 3887, 517, 9686, 5604, 287, 6, 71, 23882,
+        1925, 1030, 9093, 322, 16238, 68, 368, 26856, 20401, 1512, 4000, 892,
+        368, 635, 2482, 306, 374, 50933
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 190.9,
+      "id": 49,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 188.7,
+      "temperature": 0.0,
+      "text": " et tous les param\u00e8tres qui peuvent l'aggraver.",
+      "tokens": [
+        50933, 1030, 8317, 1512, 6220, 36506, 1956, 24335, 287, 6, 559, 20735,
+        331, 13, 51043
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 193.88,
+      "id": 50,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 191.46,
+      "temperature": 0.0,
+      "text": " Mathilde, vous aimez la Normandie, vous aimez en profiter ?",
+      "tokens": [
+        51071, 15776, 15956, 11, 2630, 46527, 89, 635, 8702, 474, 414, 11, 2630,
+        46527, 89, 465, 1740, 1681, 2506, 51192
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 195.42000000000002,
+      "id": 51,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 193.88,
+      "temperature": 0.0,
+      "text": " Beaucoup, beaucoup, exactement.",
+      "tokens": [51192, 879, 8611, 11, 8796, 11, 38111, 13, 51269]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 197.94,
+      "id": 52,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 196.22,
+      "temperature": 0.0,
+      "text": " Votre terrain de jeu est immense ?",
+      "tokens": [
+        51309, 691, 310, 265, 17674, 368, 16748, 871, 22920, 2506, 51395
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 200.1,
+      "id": 53,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 197.94,
+      "temperature": 0.0,
+      "text": " Ah oui, il est tr\u00e8s vert et il est magnifique.",
+      "tokens": [
+        51395, 2438, 14367, 11, 1930, 871, 5732, 6509, 1030, 1930, 871, 4944,
+        28134, 13, 51503
+      ]
+    },
+    {
+      "avg_logprob": -0.08893257879441785,
+      "compression_ratio": 1.670846394984326,
+      "end": 203.16,
+      "id": 54,
+      "no_speech_prob": 3.182675650803546e-11,
+      "seek": 17734,
+      "start": 200.64000000000001,
+      "temperature": 0.0,
+      "text": " O\u00f9 allez-vous en g\u00e9n\u00e9ral quand vous vous promenez ?",
+      "tokens": [
+        51530, 422, 5035, 18146, 12, 16514, 465, 27796, 6932, 2630, 2630, 2234,
+        15530, 2506, 51656
+      ]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 208.64,
+      "id": 55,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 203.16,
+      "temperature": 0.0,
+      "text": " On a la chance d'avoir les bords de Seine, des superbes ch\u00e2teaux comme le ch\u00e2teau de Martinville,",
+      "tokens": [
+        50365, 1282, 257, 635, 2931, 274, 6, 17239, 1512, 272, 5703, 368, 1100,
+        533, 11, 730, 1687, 6446, 417, 33680, 7511, 5173, 476, 417, 33680, 1459,
+        368, 9184, 8386, 11, 50639
+      ]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 213.46,
+      "id": 56,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 208.78,
+      "temperature": 0.0,
+      "text": " notamment les abbayes de Jumi\u00e8ges, les domaines d'Arcourt, on a vraiment l'embarras du choix.",
+      "tokens": [
+        50646, 26165, 1512, 16903, 320, 279, 368, 508, 17800, 1462, 2880, 11,
+        1512, 9274, 279, 274, 6, 10683, 66, 33403, 11, 322, 257, 8322, 287, 6,
+        33748, 2284, 296, 1581, 32688, 13, 50880
+      ]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 216.7,
+      "id": 57,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 213.98,
+      "temperature": 0.0,
+      "text": " Mathilde, bienvenue au jeu, aux c\u00f4t\u00e9s d'Aur\u00e9lie Kenney.",
+      "tokens": [
+        50906, 15776, 15956, 11, 3610, 29307, 1609, 16748, 11, 7865, 16857,
+        2191, 274, 6, 32, 374, 526, 6302, 8273, 2397, 13, 51042
+      ]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 217.62,
+      "id": 58,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 216.8,
+      "temperature": 0.0,
+      "text": " Bonjour Aur\u00e9lie.",
+      "tokens": [51047, 25431, 26945, 526, 6302, 13, 51088]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 218.54,
+      "id": 59,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 217.96,
+      "temperature": 0.0,
+      "text": " Bonjour Nicolas.",
+      "tokens": [51105, 25431, 38268, 13, 51134]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 220.14,
+      "id": 60,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 218.68,
+      "temperature": 0.0,
+      "text": " Quelle est votre profession Aur\u00e9lie ?",
+      "tokens": [
+        51141, 4493, 2447, 871, 10087, 7032, 26945, 526, 6302, 2506, 51214
+      ]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 224.64,
+      "id": 61,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 220.14,
+      "temperature": 0.0,
+      "text": " Alors je fais de la gestion de risque op\u00e9rationnel pour un organisme public, proche de l'audit interne.",
+      "tokens": [
+        51214, 9946, 1506, 12153, 368, 635, 7219, 313, 368, 37574, 999, 27901,
+        6396, 2016, 517, 15223, 1398, 1908, 11, 447, 1876, 368, 287, 6, 3751,
+        270, 728, 716, 13, 51439
+      ]
+    },
+    {
+      "avg_logprob": -0.12043941382205847,
+      "compression_ratio": 1.5806451612903225,
+      "end": 226.92,
+      "id": 62,
+      "no_speech_prob": 3.217380875608633e-11,
+      "seek": 20316,
+      "start": 224.85999999999999,
+      "temperature": 0.0,
+      "text": " Ah, c'est un petit peu li\u00e9 \u00e0 l'audit interne, d'accord.",
+      "tokens": [
+        51450, 2438, 11, 269, 6, 377, 517, 9686, 5604, 375, 526, 1531, 287, 6,
+        3751, 270, 728, 716, 11, 274, 6, 19947, 13, 51553
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 228.66,
+      "id": 63,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 226.92,
+      "temperature": 0.0,
+      "text": " Si on veut se la jouer.",
+      "tokens": [50365, 4909, 322, 14873, 369, 635, 30823, 13, 50452]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 233.88,
+      "id": 64,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 229.0,
+      "temperature": 0.0,
+      "text": " Oui, c'est \u00e7a, donc algologue d'un c\u00f4t\u00e9, audite interne de l'autre, c'est tr\u00e8s bien.",
+      "tokens": [
+        50469, 14005, 11, 269, 6, 377, 2788, 11, 5926, 3501, 42298, 274, 6, 409,
+        18437, 11, 2379, 642, 728, 716, 368, 287, 6, 19702, 11, 269, 6, 377,
+        5732, 3610, 13, 50713
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 235.04,
+      "id": 65,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 234.04,
+      "temperature": 0.0,
+      "text": " Et vous habitez Rouen ?",
+      "tokens": [50721, 3790, 2630, 3025, 32049, 28392, 268, 2506, 50771]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 235.67999999999998,
+      "id": 66,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 235.04,
+      "temperature": 0.0,
+      "text": " Oui, tout \u00e0 fait.",
+      "tokens": [50771, 14005, 11, 3486, 1531, 3887, 13, 50803]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 239.26,
+      "id": 67,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 235.88,
+      "temperature": 0.0,
+      "text": " Vous aimez, Aur\u00e9lie, la danse m\u00e9di\u00e9vale, vous pratiquez la danse m\u00e9di\u00e9vale ?",
+      "tokens": [
+        50813, 10802, 46527, 89, 11, 26945, 526, 6302, 11, 635, 3277, 405,
+        42436, 26375, 1220, 11, 2630, 43740, 89, 635, 3277, 405, 42436, 26375,
+        1220, 2506, 50982
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 243.2,
+      "id": 68,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 239.26,
+      "temperature": 0.0,
+      "text": " Oui, je fais partie d'une association de danse m\u00e9di\u00e9vale qui s'appelle Dancerie Mondiale.",
+      "tokens": [
+        50982, 14005, 11, 1506, 12153, 17465, 274, 6, 2613, 14598, 368, 3277,
+        405, 42436, 26375, 1220, 1956, 262, 6, 25543, 3394, 1776, 414, 7492,
+        25051, 13, 51179
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 246.44,
+      "id": 69,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 243.39999999999998,
+      "temperature": 0.0,
+      "text": " Et d'ailleurs, cet apr\u00e8s-midi m\u00eame, vous allez vous produire ?",
+      "tokens": [
+        51189, 3790, 274, 6, 19400, 11, 8603, 13274, 12, 76, 12716, 5698, 11,
+        2630, 18146, 2630, 1082, 621, 2506, 51341
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 249.23999999999998,
+      "id": 70,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 246.44,
+      "temperature": 0.0,
+      "text": " Oui, je danse dans les rues de Rouen pour les f\u00eates Jeanne d'Arc.",
+      "tokens": [
+        51341, 14005, 11, 1506, 3277, 405, 2680, 1512, 367, 1247, 368, 28392,
+        268, 2016, 1512, 283, 38262, 2588, 12674, 274, 6, 10683, 66, 13, 51481
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 250.32,
+      "id": 71,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 249.66,
+      "temperature": 0.0,
+      "text": " \u00c0 partir de ?",
+      "tokens": [51502, 19018, 13906, 368, 2506, 51535]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 251.79999999999998,
+      "id": 72,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 250.32,
+      "temperature": 0.0,
+      "text": " \u00c0 partir de 14h, cet apr\u00e8s-midi.",
+      "tokens": [
+        51535, 19018, 13906, 368, 3499, 71, 11, 8603, 13274, 12, 76, 12716, 13,
+        51609
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 253.29999999999998,
+      "id": 73,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 251.95999999999998,
+      "temperature": 0.0,
+      "text": " On ne va pas vous retenir trop longtemps alors ?",
+      "tokens": [
+        51617, 1282, 408, 2773, 1736, 2630, 319, 1147, 347, 9006, 32437, 11246,
+        2506, 51684
+      ]
+    },
+    {
+      "avg_logprob": -0.12334562404989609,
+      "compression_ratio": 1.7210682492581602,
+      "end": 253.98,
+      "id": 74,
+      "no_speech_prob": 2.8886381134296535e-11,
+      "seek": 22692,
+      "start": 253.29999999999998,
+      "temperature": 0.0,
+      "text": " Non, non, non, non.",
+      "tokens": [51684, 8774, 11, 2107, 11, 2107, 11, 2107, 13, 51718]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 256.08,
+      "id": 75,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 253.98,
+      "temperature": 0.0,
+      "text": " On peut venir, c'est gratuit je suppose ?",
+      "tokens": [
+        50365, 1282, 5977, 20817, 11, 269, 6, 377, 38342, 1506, 7297, 2506,
+        50470
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 260.26,
+      "id": 76,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 256.08,
+      "temperature": 0.0,
+      "text": " C'est enti\u00e8rement gratuit, tout se passe dans les rues de Rouen, dans le centre historique,",
+      "tokens": [
+        50470, 383, 6, 377, 948, 29922, 38342, 11, 3486, 369, 14530, 2680, 1512,
+        367, 1247, 368, 28392, 268, 11, 2680, 476, 10093, 4058, 1925, 11, 50679
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 263.24,
+      "id": 77,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 260.78,
+      "temperature": 0.0,
+      "text": " \u00e9galement du c\u00f4t\u00e9 de Saint-Sever sur la rive gauche.",
+      "tokens": [
+        50705, 20503, 1581, 18437, 368, 12902, 12, 50, 1054, 1022, 635, 367,
+        488, 36724, 13, 50828
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 267.4,
+      "id": 78,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 263.44,
+      "temperature": 0.0,
+      "text": " Donc c'est vraiment \u00e0 l'ensemble de la population et il y a beaucoup, beaucoup d'animation,",
+      "tokens": [
+        50838, 7477, 269, 6, 377, 8322, 1531, 287, 6, 43004, 368, 635, 4415,
+        1030, 1930, 288, 257, 8796, 11, 8796, 274, 6, 17869, 399, 11, 51036
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 269.06,
+      "id": 79,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 267.59999999999997,
+      "temperature": 0.0,
+      "text": " beaucoup de troupes de danse, donc venez.",
+      "tokens": [
+        51046, 8796, 368, 504, 1250, 279, 368, 3277, 405, 11, 5926, 371, 15530,
+        13, 51119
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 271.08,
+      "id": 80,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 269.26,
+      "temperature": 0.0,
+      "text": " Pour ces danses, on vous retrouve cet apr\u00e8s-midi.",
+      "tokens": [
+        51129, 8732, 7879, 2680, 279, 11, 322, 2630, 30909, 8603, 13274, 12, 76,
+        12716, 13, 51220
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 273.5,
+      "id": 81,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 271.38,
+      "temperature": 0.0,
+      "text": " Aur\u00e9lie, pas toute seule, vous \u00eates combien \u00e0 peu pr\u00e8s ?",
+      "tokens": [
+        51235, 26945, 526, 6302, 11, 1736, 14953, 18800, 11, 2630, 18935, 48975,
+        1531, 5604, 25350, 2506, 51341
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 277.36,
+      "id": 82,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 273.5,
+      "temperature": 0.0,
+      "text": " Alors l\u00e0, on sera une quinzaine de danseurs pour ma troupe, mais il y a d'autres troupes aussi.",
+      "tokens": [
+        51341, 9946, 3684, 11, 322, 15021, 2251, 42215, 89, 7119, 368, 3277,
+        405, 2156, 2016, 463, 3455, 494, 11, 2420, 1930, 288, 257, 274, 6,
+        16752, 504, 1250, 279, 6212, 13, 51534
+      ]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 278.46,
+      "id": 83,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 277.52,
+      "temperature": 0.0,
+      "text": " \u00c7a doit \u00eatre spectaculaire.",
+      "tokens": [51542, 11527, 19193, 7418, 6177, 41422, 621, 13, 51589]
+    },
+    {
+      "avg_logprob": -0.13044596672058106,
+      "compression_ratio": 1.6256281407035176,
+      "end": 283.38,
+      "id": 84,
+      "no_speech_prob": 2.6513029618979722e-11,
+      "seek": 25398,
+      "start": 278.84,
+      "temperature": 0.0,
+      "text": " Aur\u00e9lie Kennais, Mathilde Quetta r\u00e9unie sur France Inter \u00e0 Anfreville-Lamivois.",
+      "tokens": [
+        51608, 26945, 526, 6302, 8273, 629, 271, 11, 15776, 15956, 2326, 16593,
+        3960, 409, 414, 1022, 6190, 5751, 1531, 1107, 19325, 8386, 12, 43, 335,
+        6340, 271, 13, 51835
+      ]
+    },
+    {
+      "avg_logprob": -0.11337718756302544,
+      "compression_ratio": 1.4183673469387754,
+      "end": 289.66,
+      "id": 85,
+      "no_speech_prob": 4.0391686523255643e-11,
+      "seek": 28398,
+      "start": 284.98,
+      "temperature": 0.0,
+      "text": " Premi\u00e8re question bleue de Laura Brunel \u00e0 Moulin-Angilbert dans la Ni\u00e8vre.",
+      "tokens": [
+        50415, 13011, 10195, 1168, 5408, 622, 368, 13220, 1603, 409, 338, 1531,
+        376, 3298, 259, 12, 23156, 388, 4290, 2680, 635, 12370, 1462, 34869, 13,
+        50649
+      ]
+    },
+    {
+      "avg_logprob": -0.11337718756302544,
+      "compression_ratio": 1.4183673469387754,
+      "end": 294.78000000000003,
+      "id": 86,
+      "no_speech_prob": 4.0391686523255643e-11,
+      "seek": 28398,
+      "start": 290.02000000000004,
+      "temperature": 0.0,
+      "text": " Quel animal est plus connu sous le nom de Canis lupus familiaris ?",
+      "tokens": [
+        50667, 43521, 5496, 871, 1804, 416, 16241, 16686, 476, 5369, 368, 1664,
+        271, 287, 1010, 301, 4963, 271, 2506, 50905
+      ]
+    },
+    {
+      "avg_logprob": -0.11337718756302544,
+      "compression_ratio": 1.4183673469387754,
+      "end": 297.12,
+      "id": 87,
+      "no_speech_prob": 4.0391686523255643e-11,
+      "seek": 28398,
+      "start": 294.78000000000003,
+      "temperature": 0.0,
+      "text": " Alors j'aurais peut-\u00eatre dit les choses d'une autre fa\u00e7on.",
+      "tokens": [
+        50905, 9946, 361, 6, 44608, 5977, 12, 9498, 6176, 1512, 14488, 274, 6,
+        2613, 15081, 20725, 13, 51022
+      ]
+    },
+    {
+      "avg_logprob": -0.11337718756302544,
+      "compression_ratio": 1.4183673469387754,
+      "end": 303.38,
+      "id": 88,
+      "no_speech_prob": 4.0391686523255643e-11,
+      "seek": 28398,
+      "start": 297.54,
+      "temperature": 0.0,
+      "text": " Sous quel nom conna\u00eet-on mieux l'animal nomm\u00e9 Canis lupus familiaris ?",
+      "tokens": [
+        51043, 318, 563, 7178, 5369, 15477, 20028, 12, 266, 20401, 287, 6, 282,
+        10650, 297, 1204, 526, 1664, 271, 287, 1010, 301, 4963, 271, 2506, 51335
+      ]
+    },
+    {
+      "avg_logprob": -0.1801668856324268,
+      "compression_ratio": 1.4545454545454546,
+      "end": 305.84,
+      "id": 89,
+      "no_speech_prob": 4.699349243075801e-11,
+      "seek": 30338,
+      "start": 303.38,
+      "temperature": 0.0,
+      "text": " Le chien ?",
+      "tokens": [50365, 1456, 417, 1053, 2506, 50488]
+    },
+    {
+      "avg_logprob": -0.1801668856324268,
+      "compression_ratio": 1.4545454545454546,
+      "end": 309.76,
+      "id": 90,
+      "no_speech_prob": 4.699349243075801e-11,
+      "seek": 30338,
+      "start": 305.84,
+      "temperature": 0.0,
+      "text": " Mais oui, c'est le chien en effet, oui, c'est le chien qu'on conna\u00eet,",
+      "tokens": [
+        50488, 6313, 14367, 11, 269, 6, 377, 476, 417, 1053, 465, 30960, 11,
+        14367, 11, 269, 6, 377, 476, 417, 1053, 421, 6, 266, 15477, 20028, 11,
+        50684
+      ]
+    },
+    {
+      "avg_logprob": -0.1801668856324268,
+      "compression_ratio": 1.4545454545454546,
+      "end": 315.92,
+      "id": 91,
+      "no_speech_prob": 4.699349243075801e-11,
+      "seek": 30338,
+      "start": 310.14,
+      "temperature": 0.0,
+      "text": " dont l'anc\u00eatre est le loup gris, sous esp\u00e8ce domestique du loup gris pour le chien,",
+      "tokens": [
+        50703, 9400, 287, 6, 4463, 9498, 871, 476, 287, 1250, 677, 271, 11,
+        16686, 7089, 30236, 39125, 1925, 1581, 287, 1250, 677, 271, 2016, 476,
+        417, 1053, 11, 50992
+      ]
+    },
+    {
+      "avg_logprob": -0.1801668856324268,
+      "compression_ratio": 1.4545454545454546,
+      "end": 318.71999999999997,
+      "id": 92,
+      "no_speech_prob": 4.699349243075801e-11,
+      "seek": 30338,
+      "start": 316.1,
+      "temperature": 0.0,
+      "text": " et donc Canis lupus familiaris.",
+      "tokens": [
+        51001, 1030, 5926, 1664, 271, 287, 1010, 301, 4963, 271, 13, 51132
+      ]
+    },
+    {
+      "avg_logprob": -0.1801668856324268,
+      "compression_ratio": 1.4545454545454546,
+      "end": 321.08,
+      "id": 93,
+      "no_speech_prob": 4.699349243075801e-11,
+      "seek": 30338,
+      "start": 319.38,
+      "temperature": 0.0,
+      "text": " Question bleue, la deuxi\u00e8me d'aujourd'hui.",
+      "tokens": [
+        51165, 14464, 5408, 622, 11, 635, 29112, 274, 6, 1459, 13111, 6, 10556,
+        13, 51250
+      ]
+    },
+    {
+      "avg_logprob": -0.1801668856324268,
+      "compression_ratio": 1.4545454545454546,
+      "end": 324.56,
+      "id": 94,
+      "no_speech_prob": 4.699349243075801e-11,
+      "seek": 30338,
+      "start": 321.54,
+      "temperature": 0.0,
+      "text": " Au nom de l'association Valentin A.E.I. \u00e0 la Roche-sur-Yon.",
+      "tokens": [
+        51273, 12160, 5369, 368, 287, 6, 49146, 399, 17961, 259, 316, 13, 36,
+        13, 40, 13, 1531, 635, 3101, 1876, 12, 36054, 12, 56, 266, 13, 51424
+      ]
+    },
+    {
+      "avg_logprob": -0.09451941312369654,
+      "compression_ratio": 1.2,
+      "end": 330.54,
+      "id": 95,
+      "no_speech_prob": 3.2734807919876374e-11,
+      "seek": 32456,
+      "start": 324.56,
+      "temperature": 0.0,
+      "text": " Fils de Louis XIII et d'Anne d'Autriche, \u00e9galement fr\u00e8re de Louis XIV,",
+      "tokens": [
+        50365, 479, 4174, 368, 9763, 1783, 28952, 1030, 274, 6, 7828, 716, 274,
+        6, 49769, 81, 9304, 11, 20503, 431, 4212, 368, 9763, 1783, 10375, 11,
+        50664
+      ]
+    },
+    {
+      "avg_logprob": -0.09451941312369654,
+      "compression_ratio": 1.2,
+      "end": 337.6,
+      "id": 96,
+      "no_speech_prob": 3.2734807919876374e-11,
+      "seek": 32456,
+      "start": 331.34,
+      "temperature": 0.0,
+      "text": " Philippe de France, duc d'Orl\u00e9ans, avait un surnom \u00e0 la cour, un titre disons, lequel ?",
+      "tokens": [
+        50704, 13694, 68, 368, 6190, 11, 274, 1311, 274, 6, 21520, 29728, 599,
+        11, 11853, 517, 39270, 298, 1531, 635, 1005, 11, 517, 44161, 717, 892,
+        11, 39439, 2506, 51017
+      ]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 341.14000000000004,
+      "id": 97,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 337.6,
+      "temperature": 0.0,
+      "text": " Fils de Louis XIII et d'Anne d'Autriche, fr\u00e8re de Louis XIV,",
+      "tokens": [
+        50365, 479, 4174, 368, 9763, 1783, 28952, 1030, 274, 6, 7828, 716, 274,
+        6, 49769, 81, 9304, 11, 431, 4212, 368, 9763, 1783, 10375, 11, 50542
+      ]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 346.22,
+      "id": 98,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 342.0,
+      "temperature": 0.0,
+      "text": " Philippe de France, duc d'Orl\u00e9ans, avait un surnom \u00e0 la cour, lequel ?",
+      "tokens": [
+        50585, 13694, 68, 368, 6190, 11, 274, 1311, 274, 6, 21520, 29728, 599,
+        11, 11853, 517, 39270, 298, 1531, 635, 1005, 11, 39439, 2506, 50796
+      ]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 347.44,
+      "id": 99,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 346.22,
+      "temperature": 0.0,
+      "text": " Philippe d'Orl\u00e9ans.",
+      "tokens": [50796, 13694, 68, 274, 6, 21520, 29728, 599, 13, 50857]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 347.94,
+      "id": 100,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 347.66,
+      "temperature": 0.0,
+      "text": " Monsieur.",
+      "tokens": [50868, 34941, 13, 50882]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 350.72,
+      "id": 101,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 348.46000000000004,
+      "temperature": 0.0,
+      "text": " On l'appelait, on le surnommait, c'\u00e9tait m\u00eame un titre.",
+      "tokens": [
+        50908, 1282, 287, 6, 1746, 338, 1001, 11, 322, 476, 39270, 1204, 1001,
+        11, 269, 6, 9743, 5698, 517, 44161, 13, 51021
+      ]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 351.14000000000004,
+      "id": 102,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 350.88,
+      "temperature": 0.0,
+      "text": " Monsieur.",
+      "tokens": [51029, 34941, 13, 51042]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 353.64000000000004,
+      "id": 103,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 351.32000000000005,
+      "temperature": 0.0,
+      "text": " C'\u00e9tait plus qu'un surnom, d'ailleurs le titre Monsieur.",
+      "tokens": [
+        51051, 383, 6, 9743, 1804, 421, 6, 409, 39270, 298, 11, 274, 6, 19400,
+        476, 44161, 34941, 13, 51167
+      ]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 354.6,
+      "id": 104,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 353.8,
+      "temperature": 0.0,
+      "text": " Bonne r\u00e9ponse Aur\u00e9lie.",
+      "tokens": [51175, 7368, 716, 40967, 26945, 526, 6302, 13, 51215]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 355.72,
+      "id": 105,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 355.38,
+      "temperature": 0.0,
+      "text": " Et Mathilde.",
+      "tokens": [51254, 3790, 15776, 15956, 13, 51271]
+    },
+    {
+      "avg_logprob": -0.18799983538114107,
+      "compression_ratio": 1.6108949416342413,
+      "end": 364.8,
+      "id": 106,
+      "no_speech_prob": 3.473460061242939e-11,
+      "seek": 33760,
+      "start": 359.78000000000003,
+      "temperature": 0.0,
+      "text": " Sous l'Ancien R\u00e9gime, Monsieur \u00e9tait un titre donn\u00e9 aux fr\u00e8res puis-n\u00e9s du roi,",
+      "tokens": [
+        51474, 318, 563, 287, 6, 7828, 537, 268, 497, 9095, 1312, 11, 34941,
+        11806, 517, 44161, 31165, 7865, 431, 13927, 9093, 12, 77, 2191, 1581,
+        744, 72, 11, 51725
+      ]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 367.56,
+      "id": 107,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 364.8,
+      "temperature": 0.0,
+      "text": " donc puis-n\u00e9s, n\u00e9s juste apr\u00e8s le roi.",
+      "tokens": [
+        50365, 5926, 9093, 12, 77, 2191, 11, 297, 2191, 13016, 13274, 476, 744,
+        72, 13, 50503
+      ]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 368.1,
+      "id": 108,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 367.78000000000003,
+      "temperature": 0.0,
+      "text": " Monsieur.",
+      "tokens": [50514, 34941, 13, 50530]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 370.46000000000004,
+      "id": 109,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 368.34000000000003,
+      "temperature": 0.0,
+      "text": " C'\u00e9tait le cas de Philippe de France, Philippe d'Orl\u00e9ans.",
+      "tokens": [
+        50542, 383, 6, 9743, 476, 3058, 368, 13694, 68, 368, 6190, 11, 13694,
+        68, 274, 6, 21520, 29728, 599, 13, 50648
+      ]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 373.98,
+      "id": 110,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 371.12,
+      "temperature": 0.0,
+      "text": " Question bleue de Christine Beck, \u00e0 Pignan dans les Rots.",
+      "tokens": [
+        50681, 14464, 5408, 622, 368, 24038, 19184, 11, 1531, 430, 788, 282,
+        2680, 1512, 497, 1971, 13, 50824
+      ]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 379.8,
+      "id": 111,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 374.76,
+      "temperature": 0.0,
+      "text": " Dans quel d\u00e9partement se trouve l'\u00e9glise abbatiale Sainte-Foy de Conques ?",
+      "tokens": [
+        50863, 16897, 7178, 37745, 1712, 369, 19359, 287, 6, 526, 7191, 908,
+        410, 11980, 25051, 318, 491, 975, 12, 37, 939, 368, 2656, 7519, 2506,
+        51115
+      ]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 388.48,
+      "id": 112,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 384.32,
+      "temperature": 0.0,
+      "text": " Je ne sais pas, le Finist\u00e8re ?",
+      "tokens": [
+        51341, 2588, 408, 11757, 1736, 11, 476, 3773, 468, 4212, 2506, 51549
+      ]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 388.8,
+      "id": 113,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 388.48,
+      "temperature": 0.0,
+      "text": " Le Finist\u00e8re.",
+      "tokens": [51549, 1456, 3773, 468, 4212, 13, 51565]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 390.86,
+      "id": 114,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 390.04,
+      "temperature": 0.0,
+      "text": " Or et Loire ?",
+      "tokens": [51627, 1610, 1030, 6130, 621, 2506, 51668]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 391.90000000000003,
+      "id": 115,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 390.86,
+      "temperature": 0.0,
+      "text": " L'Or et Loire non plus.",
+      "tokens": [51668, 441, 6, 21520, 1030, 6130, 621, 2107, 1804, 13, 51720]
+    },
+    {
+      "avg_logprob": -0.2356524359911008,
+      "compression_ratio": 1.4556962025316456,
+      "end": 394.78000000000003,
+      "id": 116,
+      "no_speech_prob": 3.3628679702024655e-11,
+      "seek": 36480,
+      "start": 393.7,
+      "temperature": 0.0,
+      "text": " C\u00f4te d'Or ?",
+      "tokens": [51810, 383, 2851, 975, 274, 6, 21520, 2506, 51864]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 395.67999999999995,
+      "id": 117,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 394.78,
+      "temperature": 0.0,
+      "text": " Pas la C\u00f4te d'Or.",
+      "tokens": [50365, 14199, 635, 383, 2851, 975, 274, 6, 21520, 13, 50410]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 397.47999999999996,
+      "id": 118,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 395.88,
+      "temperature": 0.0,
+      "text": " \u00c9glise abbatiale de Conques.",
+      "tokens": [
+        50420, 4922, 7191, 908, 410, 11980, 25051, 368, 2656, 7519, 13, 50500
+      ]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 401.4,
+      "id": 119,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 400.94,
+      "temperature": 0.0,
+      "text": " Allez-y.",
+      "tokens": [50673, 29616, 12, 88, 13, 50696]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 402.53999999999996,
+      "id": 120,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 401.85999999999996,
+      "temperature": 0.0,
+      "text": " Pyr\u00e9n\u00e9es orientales ?",
+      "tokens": [50719, 430, 6016, 3516, 6836, 8579, 4229, 2506, 50753]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 403.0,
+      "id": 121,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 402.53999999999996,
+      "temperature": 0.0,
+      "text": " Un tour de France.",
+      "tokens": [50753, 1156, 3512, 368, 6190, 13, 50776]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 404.21999999999997,
+      "id": 122,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 403.15999999999997,
+      "temperature": 0.0,
+      "text": " Les Pyr\u00e9n\u00e9es orientales, non.",
+      "tokens": [
+        50784, 6965, 430, 6016, 3516, 6836, 8579, 4229, 11, 2107, 13, 50837
+      ]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 407.65999999999997,
+      "id": 123,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 406.65999999999997,
+      "temperature": 0.0,
+      "text": " Haute-Savoie ?",
+      "tokens": [50959, 4064, 1169, 12, 50, 25713, 414, 2506, 51009]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 408.55999999999995,
+      "id": 124,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 407.65999999999997,
+      "temperature": 0.0,
+      "text": " Pas la Haute-Savoie.",
+      "tokens": [51009, 14199, 635, 4064, 1169, 12, 50, 25713, 414, 13, 51054]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 411.55999999999995,
+      "id": 125,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 409.91999999999996,
+      "temperature": 0.0,
+      "text": " Question repos\u00e9e tout \u00e0 l'heure.",
+      "tokens": [
+        51122, 14464, 1085, 329, 3856, 3486, 1531, 287, 6, 23084, 13, 51204
+      ]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 414.97999999999996,
+      "id": 126,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 411.71999999999997,
+      "temperature": 0.0,
+      "text": " Je rappelle qu'il faudra trouver le d\u00e9partement, le nom du d\u00e9partement,",
+      "tokens": [
+        51212, 2588, 43736, 421, 6, 388, 38694, 424, 23546, 476, 37745, 1712,
+        11, 476, 5369, 1581, 37745, 1712, 11, 51375
+      ]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 420.14,
+      "id": 127,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 415.4,
+      "temperature": 0.0,
+      "text": " dans lequel est situ\u00e9e l'\u00e9glise abbatiale Sainte-Foy de Conques,",
+      "tokens": [
+        51396, 2680, 39439, 871, 2054, 3856, 287, 6, 526, 7191, 908, 410, 11980,
+        25051, 318, 491, 975, 12, 37, 939, 368, 2656, 7519, 11, 51633
+      ]
+    },
+    {
+      "avg_logprob": -0.20960911601579107,
+      "compression_ratio": 1.528688524590164,
+      "end": 421.85999999999996,
+      "id": 128,
+      "no_speech_prob": 3.2408468270128665e-11,
+      "seek": 39478,
+      "start": 420.47999999999996,
+      "temperature": 0.0,
+      "text": " avec des vitraux c\u00e9l\u00e8bres.",
+      "tokens": [
+        51650, 4163, 730, 9467, 424, 2449, 29064, 1462, 46823, 13, 51719
+      ]
+    },
+    {
+      "avg_logprob": -0.1539015039667353,
+      "compression_ratio": 1.4268774703557312,
+      "end": 423.58000000000004,
+      "id": 129,
+      "no_speech_prob": 3.687325791923435e-11,
+      "seek": 42186,
+      "start": 422.42,
+      "temperature": 0.0,
+      "text": " Je poursuis l'\u00e9mission.",
+      "tokens": [50393, 2588, 2016, 82, 8479, 287, 6, 4011, 3106, 13, 50451]
+    },
+    {
+      "avg_logprob": -0.1539015039667353,
+      "compression_ratio": 1.4268774703557312,
+      "end": 427.86,
+      "id": 130,
+      "no_speech_prob": 3.687325791923435e-11,
+      "seek": 42186,
+      "start": 423.86,
+      "temperature": 0.0,
+      "text": " Nous sommes ensemble sur France Inter pour continuer \u00e0 jouer aux c\u00f4t\u00e9s de Mathilde et d'Aur\u00e9lie",
+      "tokens": [
+        50465, 15343, 25232, 19492, 1022, 6190, 5751, 2016, 35660, 1531, 30823,
+        7865, 16857, 2191, 368, 15776, 15956, 1030, 274, 6, 32, 374, 526, 6302,
+        50665
+      ]
+    },
+    {
+      "avg_logprob": -0.1539015039667353,
+      "compression_ratio": 1.4268774703557312,
+      "end": 430.22,
+      "id": 131,
+      "no_speech_prob": 3.687325791923435e-11,
+      "seek": 42186,
+      "start": 427.86,
+      "temperature": 0.0,
+      "text": " en r\u00e9pondant \u00e0 cette question blanche.",
+      "tokens": [
+        50665, 465, 26027, 394, 1531, 5550, 1168, 888, 22806, 13, 50783
+      ]
+    },
+    {
+      "avg_logprob": -0.1539015039667353,
+      "compression_ratio": 1.4268774703557312,
+      "end": 432.52000000000004,
+      "id": 132,
+      "no_speech_prob": 3.687325791923435e-11,
+      "seek": 42186,
+      "start": 430.58000000000004,
+      "temperature": 0.0,
+      "text": " Dany Hu\u00e9bert, qui habite Nantes,",
+      "tokens": [
+        50801, 413, 1325, 11874, 526, 4290, 11, 1956, 3025, 642, 426, 9327, 11,
+        50898
+      ]
+    },
+    {
+      "avg_logprob": -0.1539015039667353,
+      "compression_ratio": 1.4268774703557312,
+      "end": 437.24,
+      "id": 133,
+      "no_speech_prob": 3.687325791923435e-11,
+      "seek": 42186,
+      "start": 432.98,
+      "temperature": 0.0,
+      "text": " quel personnage de bande dessin\u00e9e cr\u00e9\u00e9 en 1934 par Andr\u00e9 Dax",
+      "tokens": [
+        50921, 7178, 43952, 368, 46836, 6874, 259, 3856, 15609, 526, 465, 1294,
+        12249, 971, 400, 10521, 413, 2797, 51134
+      ]
+    },
+    {
+      "avg_logprob": -0.1539015039667353,
+      "compression_ratio": 1.4268774703557312,
+      "end": 443.26,
+      "id": 134,
+      "no_speech_prob": 3.687325791923435e-11,
+      "seek": 42186,
+      "start": 437.24,
+      "temperature": 0.0,
+      "text": " est connu pour poss\u00e9der un seul cheveu dress\u00e9 en forme de point d'interrogation sur la t\u00eate ?",
+      "tokens": [
+        51134, 871, 416, 16241, 2016, 1402, 526, 1068, 517, 24448, 947, 303, 84,
+        5231, 526, 465, 28670, 368, 935, 274, 6, 5106, 6675, 399, 1022, 635,
+        24661, 2506, 51435
+      ]
+    },
+    {
+      "avg_logprob": -0.27791206509459254,
+      "compression_ratio": 1.009090909090909,
+      "end": 444.26,
+      "id": 135,
+      "no_speech_prob": 4.067945286179153e-11,
+      "seek": 44326,
+      "start": 443.26,
+      "temperature": 0.0,
+      "text": " Titeuf ?",
+      "tokens": [50365, 314, 642, 2947, 2506, 50415]
+    },
+    {
+      "avg_logprob": -0.27791206509459254,
+      "compression_ratio": 1.009090909090909,
+      "end": 445.15999999999997,
+      "id": 136,
+      "no_speech_prob": 4.067945286179153e-11,
+      "seek": 44326,
+      "start": 444.26,
+      "temperature": 0.0,
+      "text": " Ce n'est pas Titeuf.",
+      "tokens": [50415, 8257, 297, 6, 377, 1736, 314, 642, 2947, 13, 50460]
+    },
+    {
+      "avg_logprob": -0.27791206509459254,
+      "compression_ratio": 1.009090909090909,
+      "end": 447.92,
+      "id": 137,
+      "no_speech_prob": 4.067945286179153e-11,
+      "seek": 44326,
+      "start": 445.88,
+      "temperature": 0.0,
+      "text": " Alors, 1934, Andr\u00e9 Dax.",
+      "tokens": [
+        50496, 9946, 11, 1294, 12249, 11, 400, 10521, 413, 2797, 13, 50598
+      ]
+    },
+    {
+      "avg_logprob": -0.27791206509459254,
+      "compression_ratio": 1.009090909090909,
+      "end": 450.8,
+      "id": 138,
+      "no_speech_prob": 4.067945286179153e-11,
+      "seek": 44326,
+      "start": 448.98,
+      "temperature": 0.0,
+      "text": " Point d'interrogation sur la t\u00eate.",
+      "tokens": [
+        50651, 12387, 274, 6, 5106, 6675, 399, 1022, 635, 24661, 13, 50742
+      ]
+    },
+    {
+      "avg_logprob": -0.27791206509459254,
+      "compression_ratio": 1.009090909090909,
+      "end": 453.4,
+      "id": 139,
+      "no_speech_prob": 4.067945286179153e-11,
+      "seek": 44326,
+      "start": 452.26,
+      "temperature": 0.0,
+      "text": " Des lunettes rondes.",
+      "tokens": [50815, 3885, 19039, 16049, 39353, 279, 13, 50872]
+    },
+    {
+      "avg_logprob": -0.1585875302553177,
+      "compression_ratio": 1.0909090909090908,
+      "end": 462.38,
+      "id": 140,
+      "no_speech_prob": 3.916436966400205e-11,
+      "seek": 45340,
+      "start": 453.4,
+      "temperature": 0.0,
+      "text": " C'est un nom assez connu, parce qu'on reprend ce nom pour d\u00e9signer un type de personne, disons.",
+      "tokens": [
+        50365, 383, 6, 377, 517, 5369, 15774, 416, 16241, 11, 6992, 421, 6, 266,
+        1085, 4542, 1769, 5369, 2016, 18963, 36596, 517, 2010, 368, 17219, 11,
+        717, 892, 13, 50814
+      ]
+    },
+    {
+      "avg_logprob": -0.16141626238822937,
+      "compression_ratio": 0.8627450980392157,
+      "end": 471.2,
+      "id": 141,
+      "no_speech_prob": 3.539545392894361e-11,
+      "seek": 46238,
+      "start": 462.38,
+      "temperature": 0.0,
+      "text": " Un nom qui ne vous revient pas, visiblement.",
+      "tokens": [
+        50365, 1156, 5369, 1956, 408, 2630, 3698, 1196, 1736, 11, 8974, 518, 13,
+        50806
+      ]
+    },
+    {
+      "avg_logprob": -0.2030777433025303,
+      "compression_ratio": 1.2208588957055215,
+      "end": 476.47999999999996,
+      "id": 142,
+      "no_speech_prob": 3.84261164554367e-11,
+      "seek": 47120,
+      "start": 471.2,
+      "temperature": 0.0,
+      "text": " Autre question blanche d'aujourd'hui.",
+      "tokens": [
+        50365, 6049, 265, 1168, 888, 22806, 274, 6, 1459, 13111, 6, 10556, 13,
+        50629
+      ]
+    },
+    {
+      "avg_logprob": -0.2030777433025303,
+      "compression_ratio": 1.2208588957055215,
+      "end": 482.68,
+      "id": 143,
+      "no_speech_prob": 3.84261164554367e-11,
+      "seek": 47120,
+      "start": 477.03999999999996,
+      "temperature": 0.0,
+      "text": " Envoy\u00e9e sur France Inter.fr par Val\u00e9rie Ringenot de Chor\u00eat dans le d\u00e9partement des Deux-S\u00e8vres.",
+      "tokens": [
+        50657, 2193, 35176, 3856, 1022, 6190, 5751, 13, 5779, 971, 7188, 10746,
+        497, 12343, 310, 368, 761, 284, 15519, 2680, 476, 37745, 1712, 730,
+        1346, 2449, 12, 50, 1462, 85, 495, 13, 50939
+      ]
+    },
+    {
+      "avg_logprob": -0.2030777433025303,
+      "compression_ratio": 1.2208588957055215,
+      "end": 489.53999999999996,
+      "id": 144,
+      "no_speech_prob": 3.84261164554367e-11,
+      "seek": 47120,
+      "start": 483.08,
+      "temperature": 0.0,
+      "text": " Quel artiste est connu pour sa s\u00e9rie Campbell's Soap Cans ?",
+      "tokens": [
+        50959, 43521, 5748, 68, 871, 416, 16241, 2016, 601, 18416, 25914, 311,
+        407, 569, 383, 599, 2506, 51282
+      ]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 490.14000000000004,
+      "id": 145,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 489.54,
+      "temperature": 0.0,
+      "text": " Andy Warhol.",
+      "tokens": [50365, 13285, 3630, 5449, 13, 50395]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 491.6,
+      "id": 146,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 490.44,
+      "temperature": 0.0,
+      "text": " Sans h\u00e9siter, l\u00e0, bravo.",
+      "tokens": [
+        50410, 21504, 276, 2191, 1681, 11, 3684, 11, 1548, 3080, 13, 50468
+      ]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 493.36,
+      "id": 147,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 492.06,
+      "temperature": 0.0,
+      "text": " Andy Warhol.",
+      "tokens": [50491, 13285, 3630, 5449, 13, 50556]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 501.3,
+      "id": 148,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 494.8,
+      "temperature": 0.0,
+      "text": " Oeuvre de 1962, ensemble de 32 toiles, repr\u00e9sentant chacune une bo\u00eete de conserve,",
+      "tokens": [
+        50628, 422, 68, 34171, 368, 39498, 11, 19492, 368, 8858, 281, 4680, 11,
+        40509, 394, 417, 326, 2613, 2251, 50127, 975, 368, 45240, 11, 50953
+      ]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 505.16,
+      "id": 149,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 501.74,
+      "temperature": 0.0,
+      "text": " une bo\u00eete de soupe, Campbell's Soap Cans.",
+      "tokens": [
+        50975, 2251, 50127, 975, 368, 6926, 494, 11, 25914, 311, 407, 569, 383,
+        599, 13, 51146
+      ]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 506.34000000000003,
+      "id": 150,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 505.38,
+      "temperature": 0.0,
+      "text": " Andy Warhol.",
+      "tokens": [51157, 13285, 3630, 5449, 13, 51205]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 510.64000000000004,
+      "id": 151,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 506.78000000000003,
+      "temperature": 0.0,
+      "text": " La question rouge d'aujourd'hui, de Benjamin Poisson \u00e0 Saint-L\u00f4 dans la Manche,",
+      "tokens": [
+        51227, 2369, 1168, 40605, 274, 6, 1459, 13111, 6, 10556, 11, 368, 22231,
+        6165, 30472, 1531, 12902, 12, 43, 2851, 2680, 635, 2458, 1876, 11, 51420
+      ]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 512.58,
+      "id": 152,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 511.0,
+      "temperature": 0.0,
+      "text": " \u00e9galement en r\u00e9gion Normandie.",
+      "tokens": [51438, 20503, 465, 42669, 8702, 474, 414, 13, 51517]
+    },
+    {
+      "avg_logprob": -0.17025387476360987,
+      "compression_ratio": 1.42578125,
+      "end": 518.84,
+      "id": 153,
+      "no_speech_prob": 3.6023090760339826e-11,
+      "seek": 48954,
+      "start": 512.58,
+      "temperature": 0.0,
+      "text": " Quel est ce roman paru en 1877, d\u00e9butant par ses mots ?",
+      "tokens": [
+        51517, 43521, 871, 1769, 41362, 971, 84, 465, 2443, 17512, 11, 22594,
+        394, 971, 5385, 34009, 2506, 51830
+      ]
+    },
+    {
+      "avg_logprob": -0.12579695692340148,
+      "compression_ratio": 1.9491525423728813,
+      "end": 523.84,
+      "id": 154,
+      "no_speech_prob": 4.495991079433992e-11,
+      "seek": 51884,
+      "start": 518.84,
+      "temperature": 0.0,
+      "text": " Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on.",
+      "tokens": [
+        50365, 20453, 279, 1512, 1087, 14835, 30027, 8355, 369, 725, 15750, 75,
+        317, 11, 2420, 18920, 28123, 2806, 23084, 438, 287, 6, 377, 1531, 601,
+        20725, 13, 50615
+      ]
+    },
+    {
+      "avg_logprob": -0.12579695692340148,
+      "compression_ratio": 1.9491525423728813,
+      "end": 528.5,
+      "id": 155,
+      "no_speech_prob": 4.495991079433992e-11,
+      "seek": 51884,
+      "start": 524.84,
+      "temperature": 0.0,
+      "text": " C'est le d\u00e9but de ce roman dont il faut trouver le nom.",
+      "tokens": [
+        50665, 383, 6, 377, 476, 22594, 368, 1769, 41362, 9400, 1930, 8487,
+        23546, 476, 5369, 13, 50848
+      ]
+    },
+    {
+      "avg_logprob": -0.12579695692340148,
+      "compression_ratio": 1.9491525423728813,
+      "end": 530.4200000000001,
+      "id": 156,
+      "no_speech_prob": 4.495991079433992e-11,
+      "seek": 51884,
+      "start": 529.82,
+      "temperature": 0.0,
+      "text": " 1877.",
+      "tokens": [50914, 2443, 17512, 13, 50944]
+    },
+    {
+      "avg_logprob": -0.12579695692340148,
+      "compression_ratio": 1.9491525423728813,
+      "end": 537.2,
+      "id": 157,
+      "no_speech_prob": 4.495991079433992e-11,
+      "seek": 51884,
+      "start": 534.0600000000001,
+      "temperature": 0.0,
+      "text": " Ce n'est pas un roman fran\u00e7ais, mais disons en traduction fran\u00e7aise,",
+      "tokens": [
+        51126, 8257, 297, 6, 377, 1736, 517, 41362, 21425, 11, 2420, 717, 892,
+        465, 2479, 27549, 43832, 11, 51283
+      ]
+    },
+    {
+      "avg_logprob": -0.12579695692340148,
+      "compression_ratio": 1.9491525423728813,
+      "end": 538.6600000000001,
+      "id": 158,
+      "no_speech_prob": 4.495991079433992e-11,
+      "seek": 51884,
+      "start": 537.7,
+      "temperature": 0.0,
+      "text": " il commence par",
+      "tokens": [51308, 1930, 18137, 971, 51356]
+    },
+    {
+      "avg_logprob": -0.12579695692340148,
+      "compression_ratio": 1.9491525423728813,
+      "end": 543.44,
+      "id": 159,
+      "no_speech_prob": 4.495991079433992e-11,
+      "seek": 51884,
+      "start": 538.6600000000001,
+      "temperature": 0.0,
+      "text": " Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on.",
+      "tokens": [
+        51356, 20453, 279, 1512, 1087, 14835, 30027, 8355, 369, 725, 15750, 75,
+        317, 11, 2420, 18920, 28123, 2806, 23084, 438, 287, 6, 377, 1531, 601,
+        20725, 13, 51595
+      ]
+    },
+    {
+      "avg_logprob": -0.17063341335374482,
+      "compression_ratio": 1.1985294117647058,
+      "end": 556.46,
+      "id": 160,
+      "no_speech_prob": 4.6849170376450644e-11,
+      "seek": 54884,
+      "start": 548.84,
+      "temperature": 0.0,
+      "text": " Auteur c\u00e9l\u00e8bre du 19e, roman fameux, question repos\u00e9e,",
+      "tokens": [
+        50365, 316, 42312, 29064, 1462, 2672, 1581, 1294, 68, 11, 41362, 16874,
+        2449, 11, 1168, 1085, 329, 3856, 11, 50746
+      ]
+    },
+    {
+      "avg_logprob": -0.17063341335374482,
+      "compression_ratio": 1.1985294117647058,
+      "end": 559.88,
+      "id": 161,
+      "no_speech_prob": 4.6849170376450644e-11,
+      "seek": 54884,
+      "start": 556.6800000000001,
+      "temperature": 0.0,
+      "text": " puisque nous arrivons maintenant, Mathilde et Aur\u00e9lie,",
+      "tokens": [
+        50757, 28090, 4666, 30697, 892, 14817, 11, 15776, 15956, 1030, 26945,
+        526, 6302, 11, 50917
+      ]
+    },
+    {
+      "avg_logprob": -0.17063341335374482,
+      "compression_ratio": 1.1985294117647058,
+      "end": 562.8000000000001,
+      "id": 162,
+      "no_speech_prob": 4.6849170376450644e-11,
+      "seek": 54884,
+      "start": 560.22,
+      "temperature": 0.0,
+      "text": " dans la deuxi\u00e8me partie du jeu sur France Inter.",
+      "tokens": [
+        50934, 2680, 635, 29112, 17465, 1581, 16748, 1022, 6190, 5751, 13, 51063
+      ]
+    },
+    {
+      "avg_logprob": -0.16854454387318005,
+      "compression_ratio": 1.1666666666666667,
+      "end": 571.0799999999999,
+      "id": 163,
+      "no_speech_prob": 3.746416371575023e-11,
+      "seek": 56280,
+      "start": 562.8,
+      "temperature": 0.0,
+      "text": " D'abord, reprenons cette question bleue de Christine Beck \u00e0 Pignan dans l'H\u00e9rault.",
+      "tokens": [
+        50365, 413, 6, 26100, 11, 1085, 1095, 892, 5550, 1168, 5408, 622, 368,
+        24038, 19184, 1531, 430, 788, 282, 2680, 287, 6, 39, 28199, 723, 13,
+        50779
+      ]
+    },
+    {
+      "avg_logprob": -0.16854454387318005,
+      "compression_ratio": 1.1666666666666667,
+      "end": 574.8,
+      "id": 164,
+      "no_speech_prob": 3.746416371575023e-11,
+      "seek": 56280,
+      "start": 571.38,
+      "temperature": 0.0,
+      "text": " Dans quel d\u00e9partement se trouve l'\u00e9glise abbatiale Sainte-Foy de Conques ?",
+      "tokens": [
+        50794, 16897, 7178, 37745, 1712, 369, 19359, 287, 6, 526, 7191, 908,
+        410, 11980, 25051, 318, 491, 975, 12, 37, 939, 368, 2656, 7519, 2506,
+        50965
+      ]
+    },
+    {
+      "avg_logprob": -0.1754795546384202,
+      "compression_ratio": 1.549738219895288,
+      "end": 585.38,
+      "id": 165,
+      "no_speech_prob": 3.316989738433307e-11,
+      "seek": 57480,
+      "start": 574.8,
+      "temperature": 0.0,
+      "text": " Une proposition, on arrive au bout des 15 secondes, pardon de vous presser.",
+      "tokens": [
+        50365, 16701, 24830, 11, 322, 8881, 1609, 15738, 730, 2119, 1150, 279,
+        11, 22440, 368, 2630, 1886, 260, 13, 50894
+      ]
+    },
+    {
+      "avg_logprob": -0.1754795546384202,
+      "compression_ratio": 1.549738219895288,
+      "end": 588.66,
+      "id": 166,
+      "no_speech_prob": 3.316989738433307e-11,
+      "seek": 57480,
+      "start": 587.64,
+      "temperature": 0.0,
+      "text": " Dans la Manche.",
+      "tokens": [51007, 16897, 635, 2458, 1876, 13, 51058]
+    },
+    {
+      "avg_logprob": -0.1754795546384202,
+      "compression_ratio": 1.549738219895288,
+      "end": 593.4399999999999,
+      "id": 167,
+      "no_speech_prob": 3.316989738433307e-11,
+      "seek": 57480,
+      "start": 589.62,
+      "temperature": 0.0,
+      "text": " Ce n'est pas dans la Manche, vous avez tent\u00e9 le d\u00e9partement de la Manche.",
+      "tokens": [
+        51106, 8257, 297, 6, 377, 1736, 2680, 635, 2458, 1876, 11, 2630, 11766,
+        7054, 526, 476, 37745, 1712, 368, 635, 2458, 1876, 13, 51297
+      ]
+    },
+    {
+      "avg_logprob": -0.1754795546384202,
+      "compression_ratio": 1.549738219895288,
+      "end": 598.4,
+      "id": 168,
+      "no_speech_prob": 3.316989738433307e-11,
+      "seek": 57480,
+      "start": 594.14,
+      "temperature": 0.0,
+      "text": " Cette \u00e9glise abbatiale se situe dans le d\u00e9partement de l'Aveyron,",
+      "tokens": [
+        51332, 25556, 1136, 7191, 908, 410, 11980, 25051, 369, 1394, 622, 2680,
+        476, 37745, 1712, 368, 287, 6, 32, 5603, 2044, 11, 51545
+      ]
+    },
+    {
+      "avg_logprob": -0.1754795546384202,
+      "compression_ratio": 1.549738219895288,
+      "end": 601.9799999999999,
+      "id": 169,
+      "no_speech_prob": 3.316989738433307e-11,
+      "seek": 57480,
+      "start": 598.5799999999999,
+      "temperature": 0.0,
+      "text": " Conques dans l'Aveyron, avec les vitraux de Pierre Soulages.",
+      "tokens": [
+        51554, 2656, 7519, 2680, 287, 6, 32, 5603, 2044, 11, 4163, 1512, 9467,
+        424, 2449, 368, 28461, 13588, 1660, 13, 51724
+      ]
+    },
+    {
+      "avg_logprob": -0.09459673486104826,
+      "compression_ratio": 1.5386996904024768,
+      "end": 607.7,
+      "id": 170,
+      "no_speech_prob": 3.20117855834301e-11,
+      "seek": 60198,
+      "start": 601.98,
+      "temperature": 0.0,
+      "text": " Eh oui, les vitraux de Pierre Soulages qui ornent cette magnifique \u00e9glise de Conques,",
+      "tokens": [
+        50365, 9663, 14367, 11, 1512, 9467, 424, 2449, 368, 28461, 13588, 1660,
+        1956, 420, 17469, 5550, 4944, 28134, 1136, 7191, 908, 368, 2656, 7519,
+        11, 50651
+      ]
+    },
+    {
+      "avg_logprob": -0.09459673486104826,
+      "compression_ratio": 1.5386996904024768,
+      "end": 610.64,
+      "id": 171,
+      "no_speech_prob": 3.20117855834301e-11,
+      "seek": 60198,
+      "start": 607.76,
+      "temperature": 0.0,
+      "text": " cette \u00e9glise abbatiale de Conques, dans le d\u00e9partement de l'Aveyron.",
+      "tokens": [
+        50654, 5550, 1136, 7191, 908, 410, 11980, 25051, 368, 2656, 7519, 11,
+        2680, 476, 37745, 1712, 368, 287, 6, 32, 5603, 2044, 13, 50798
+      ]
+    },
+    {
+      "avg_logprob": -0.09459673486104826,
+      "compression_ratio": 1.5386996904024768,
+      "end": 613.86,
+      "id": 172,
+      "no_speech_prob": 3.20117855834301e-11,
+      "seek": 60198,
+      "start": 611.04,
+      "temperature": 0.0,
+      "text": " Christine Beck \u00e0 Pignan dans l'H\u00e9rault re\u00e7oit 15 euros,",
+      "tokens": [
+        50818, 24038, 19184, 1531, 430, 788, 282, 2680, 287, 6, 39, 28199, 723,
+        319, 8560, 270, 2119, 14160, 11, 50959
+      ]
+    },
+    {
+      "avg_logprob": -0.09459673486104826,
+      "compression_ratio": 1.5386996904024768,
+      "end": 616.16,
+      "id": 173,
+      "no_speech_prob": 3.20117855834301e-11,
+      "seek": 60198,
+      "start": 614.12,
+      "temperature": 0.0,
+      "text": " car il s'agissait d'une question bleue.",
+      "tokens": [
+        50972, 1032, 1930, 262, 6, 559, 891, 1001, 274, 6, 2613, 1168, 5408,
+        622, 13, 51074
+      ]
+    },
+    {
+      "avg_logprob": -0.09459673486104826,
+      "compression_ratio": 1.5386996904024768,
+      "end": 620.82,
+      "id": 174,
+      "no_speech_prob": 3.20117855834301e-11,
+      "seek": 60198,
+      "start": 616.66,
+      "temperature": 0.0,
+      "text": " Autre question blanche, cette fois-ci, d'Annie Hu\u00e9bert de Nantes.",
+      "tokens": [
+        51099, 6049, 265, 1168, 888, 22806, 11, 5550, 9576, 12, 537, 11, 274, 6,
+        7828, 2766, 11874, 526, 4290, 368, 426, 9327, 13, 51307
+      ]
+    },
+    {
+      "avg_logprob": -0.09459673486104826,
+      "compression_ratio": 1.5386996904024768,
+      "end": 625.96,
+      "id": 175,
+      "no_speech_prob": 3.20117855834301e-11,
+      "seek": 60198,
+      "start": 621.3000000000001,
+      "temperature": 0.0,
+      "text": " Quel est le nom de ce personnage de bande dessin\u00e9e cr\u00e9\u00e9 en 1934 par Andr\u00e9 Dex,",
+      "tokens": [
+        51331, 43521, 871, 476, 5369, 368, 1769, 43952, 368, 46836, 6874, 259,
+        3856, 15609, 526, 465, 1294, 12249, 971, 400, 10521, 1346, 87, 11, 51564
+      ]
+    },
+    {
+      "avg_logprob": -0.09459673486104826,
+      "compression_ratio": 1.5386996904024768,
+      "end": 631.08,
+      "id": 176,
+      "no_speech_prob": 3.20117855834301e-11,
+      "seek": 60198,
+      "start": 626.64,
+      "temperature": 0.0,
+      "text": " connu pour poss\u00e9der un seul cheveu dress\u00e9 en forme de point d'interrogation sur sa t\u00eate",
+      "tokens": [
+        51598, 416, 16241, 2016, 1402, 526, 1068, 517, 24448, 947, 303, 84,
+        5231, 526, 465, 28670, 368, 935, 274, 6, 5106, 6675, 399, 1022, 601,
+        24661, 51820
+      ]
+    },
+    {
+      "avg_logprob": -0.20483616236093882,
+      "compression_ratio": 1.4210526315789473,
+      "end": 633.1600000000001,
+      "id": 177,
+      "no_speech_prob": 3.196883036071796e-11,
+      "seek": 63108,
+      "start": 631.08,
+      "temperature": 0.0,
+      "text": " et des lunettes rondes ?",
+      "tokens": [50365, 1030, 730, 19039, 16049, 39353, 279, 2506, 50469]
+    },
+    {
+      "avg_logprob": -0.20483616236093882,
+      "compression_ratio": 1.4210526315789473,
+      "end": 636.86,
+      "id": 178,
+      "no_speech_prob": 3.196883036071796e-11,
+      "seek": 63108,
+      "start": 633.1600000000001,
+      "temperature": 0.0,
+      "text": " Aventures qui sont souvent en courte, avec des blagues bien gentilles.",
+      "tokens": [
+        50469, 316, 2475, 1303, 1956, 4900, 20847, 465, 1005, 975, 11, 4163,
+        730, 888, 7063, 3610, 16108, 14835, 13, 50654
+      ]
+    },
+    {
+      "avg_logprob": -0.20483616236093882,
+      "compression_ratio": 1.4210526315789473,
+      "end": 645.0600000000001,
+      "id": 179,
+      "no_speech_prob": 3.196883036071796e-11,
+      "seek": 63108,
+      "start": 641.86,
+      "temperature": 0.0,
+      "text": " Plus de 13 000 aventures pendant pr\u00e8s de 60 ans d'ailleurs.",
+      "tokens": [
+        50904, 7721, 368, 3705, 13711, 36399, 1303, 17338, 25350, 368, 4060,
+        1567, 274, 6, 19400, 13, 51064
+      ]
+    },
+    {
+      "avg_logprob": -0.20483616236093882,
+      "compression_ratio": 1.4210526315789473,
+      "end": 647.08,
+      "id": 180,
+      "no_speech_prob": 3.196883036071796e-11,
+      "seek": 63108,
+      "start": 645.1800000000001,
+      "temperature": 0.0,
+      "text": " Quel est ce personnage ?",
+      "tokens": [51070, 43521, 871, 1769, 43952, 2506, 51165]
+    },
+    {
+      "avg_logprob": -0.20483616236093882,
+      "compression_ratio": 1.4210526315789473,
+      "end": 649.9000000000001,
+      "id": 181,
+      "no_speech_prob": 3.196883036071796e-11,
+      "seek": 63108,
+      "start": 647.08,
+      "temperature": 0.0,
+      "text": " Une id\u00e9e ? Une proposition ?",
+      "tokens": [51165, 16701, 34832, 2506, 16701, 24830, 2506, 51306]
+    },
+    {
+      "avg_logprob": -0.20483616236093882,
+      "compression_ratio": 1.4210526315789473,
+      "end": 651.5400000000001,
+      "id": 182,
+      "no_speech_prob": 3.196883036071796e-11,
+      "seek": 63108,
+      "start": 649.9000000000001,
+      "temperature": 0.0,
+      "text": " Vite ! Non, pas de proposition.",
+      "tokens": [51306, 691, 642, 2298, 8774, 11, 1736, 368, 24830, 13, 51388]
+    },
+    {
+      "avg_logprob": -0.12484943319898133,
+      "compression_ratio": 1.5232067510548524,
+      "end": 656.6999999999999,
+      "id": 183,
+      "no_speech_prob": 3.5602888692753965e-11,
+      "seek": 65154,
+      "start": 651.54,
+      "temperature": 0.0,
+      "text": " On reste sur la derni\u00e8re note du m\u00e9tallophone et je vais tendre le micro \u00e0 une personne",
+      "tokens": [
+        50365, 1282, 20694, 1022, 635, 29028, 3637, 1581, 20275, 336, 32561,
+        1030, 1506, 9369, 3928, 265, 476, 4532, 1531, 2251, 17219, 50623
+      ]
+    },
+    {
+      "avg_logprob": -0.12484943319898133,
+      "compression_ratio": 1.5232067510548524,
+      "end": 661.06,
+      "id": 184,
+      "no_speech_prob": 3.5602888692753965e-11,
+      "seek": 65154,
+      "start": 656.6999999999999,
+      "temperature": 0.0,
+      "text": " qui va courir tr\u00e8s tr\u00e8s vite pour me rejoindre devant la sc\u00e8ne, qui veut venir.",
+      "tokens": [
+        50623, 1956, 2773, 1005, 347, 5732, 5732, 24462, 2016, 385, 22087,
+        28786, 28982, 635, 42424, 11, 1956, 14873, 20817, 13, 50841
+      ]
+    },
+    {
+      "avg_logprob": -0.12484943319898133,
+      "compression_ratio": 1.5232067510548524,
+      "end": 663.7199999999999,
+      "id": 185,
+      "no_speech_prob": 3.5602888692753965e-11,
+      "seek": 65154,
+      "start": 661.48,
+      "temperature": 0.0,
+      "text": " C'est madame qui vient, qui court, ah bravo !",
+      "tokens": [
+        50862, 383, 6, 377, 5244, 529, 1956, 22876, 11, 1956, 4753, 11, 3716,
+        1548, 3080, 2298, 50974
+      ]
+    },
+    {
+      "avg_logprob": -0.12484943319898133,
+      "compression_ratio": 1.5232067510548524,
+      "end": 666.2199999999999,
+      "id": 186,
+      "no_speech_prob": 3.5602888692753965e-11,
+      "seek": 65154,
+      "start": 663.7199999999999,
+      "temperature": 0.0,
+      "text": " Oh l\u00e0 l\u00e0, c'est aussi \u00e7a, le jeu des 1000 euros, on court pour un t-shirt.",
+      "tokens": [
+        50974, 876, 3684, 3684, 11, 269, 6, 377, 6212, 2788, 11, 476, 16748,
+        730, 9714, 14160, 11, 322, 4753, 2016, 517, 256, 12, 15313, 13, 51099
+      ]
+    },
+    {
+      "avg_logprob": -0.12484943319898133,
+      "compression_ratio": 1.5232067510548524,
+      "end": 667.3199999999999,
+      "id": 187,
+      "no_speech_prob": 3.5602888692753965e-11,
+      "seek": 65154,
+      "start": 666.3,
+      "temperature": 0.0,
+      "text": " Bonjour madame, quel est votre pr\u00e9nom ?",
+      "tokens": [
+        51103, 25431, 5244, 529, 11, 7178, 871, 10087, 582, 46247, 2506, 51154
+      ]
+    },
+    {
+      "avg_logprob": -0.12484943319898133,
+      "compression_ratio": 1.5232067510548524,
+      "end": 668.8199999999999,
+      "id": 188,
+      "no_speech_prob": 3.5602888692753965e-11,
+      "seek": 65154,
+      "start": 667.3199999999999,
+      "temperature": 0.0,
+      "text": " Bonjour Marie, Nimbus.",
+      "tokens": [51154, 25431, 15130, 11, 426, 17306, 301, 13, 51229]
+    },
+    {
+      "avg_logprob": -0.18389136918628488,
+      "compression_ratio": 1.5092250922509225,
+      "end": 671.0600000000001,
+      "id": 189,
+      "no_speech_prob": 4.115431606610542e-11,
+      "seek": 66882,
+      "start": 668.82,
+      "temperature": 0.0,
+      "text": " Le professeur Nimbus, Marie.",
+      "tokens": [
+        50365, 1456, 1740, 7357, 374, 426, 17306, 301, 11, 15130, 13, 50477
+      ]
+    },
+    {
+      "avg_logprob": -0.18389136918628488,
+      "compression_ratio": 1.5092250922509225,
+      "end": 672.4000000000001,
+      "id": 190,
+      "no_speech_prob": 4.115431606610542e-11,
+      "seek": 66882,
+      "start": 671.24,
+      "temperature": 0.0,
+      "text": " T-shirt France Inter pour vous.",
+      "tokens": [50486, 314, 12, 15313, 6190, 5751, 2016, 2630, 13, 50544]
+    },
+    {
+      "avg_logprob": -0.18389136918628488,
+      "compression_ratio": 1.5092250922509225,
+      "end": 679.0,
+      "id": 191,
+      "no_speech_prob": 4.115431606610542e-11,
+      "seek": 66882,
+      "start": 673.4200000000001,
+      "temperature": 0.0,
+      "text": " Professeur Nimbus, c'est d'ailleurs un nom qui d\u00e9signe aujourd'hui un scientifique un peu farfelu ou distrait.",
+      "tokens": [
+        50595, 6039, 7357, 374, 426, 17306, 301, 11, 269, 6, 377, 274, 6, 19400,
+        517, 5369, 1956, 18963, 26341, 14023, 6, 10556, 517, 3989, 28134, 517,
+        5604, 1400, 29874, 84, 2820, 1483, 8645, 13, 50874
+      ]
+    },
+    {
+      "avg_logprob": -0.18389136918628488,
+      "compression_ratio": 1.5092250922509225,
+      "end": 685.1400000000001,
+      "id": 192,
+      "no_speech_prob": 4.115431606610542e-11,
+      "seek": 66882,
+      "start": 679.38,
+      "temperature": 0.0,
+      "text": " Professeur Nimbus, s\u00e9rie publi\u00e9e dans la presse fran\u00e7aise cr\u00e9\u00e9e en 1934 par Andr\u00e9 Dex.",
+      "tokens": [
+        50893, 6039, 7357, 374, 426, 17306, 301, 11, 18416, 49804, 3856, 2680,
+        635, 1183, 405, 43832, 15609, 3856, 465, 1294, 12249, 971, 400, 10521,
+        1346, 87, 13, 51181
+      ]
+    },
+    {
+      "avg_logprob": -0.18389136918628488,
+      "compression_ratio": 1.5092250922509225,
+      "end": 689.6400000000001,
+      "id": 193,
+      "no_speech_prob": 4.115431606610542e-11,
+      "seek": 66882,
+      "start": 685.6400000000001,
+      "temperature": 0.0,
+      "text": " Question rouge repos\u00e9e \u00e0 Mathilde Quetta et Aur\u00e9lie Kenney.",
+      "tokens": [
+        51206, 14464, 40605, 1085, 329, 3856, 1531, 15776, 15956, 2326, 16593,
+        1030, 26945, 526, 6302, 8273, 2397, 13, 51406
+      ]
+    },
+    {
+      "avg_logprob": -0.18389136918628488,
+      "compression_ratio": 1.5092250922509225,
+      "end": 692.3000000000001,
+      "id": 194,
+      "no_speech_prob": 4.115431606610542e-11,
+      "seek": 66882,
+      "start": 690.12,
+      "temperature": 0.0,
+      "text": " Question de Benjamin Poisson \u00e0 Saint-L\u00f4.",
+      "tokens": [
+        51430, 14464, 368, 22231, 6165, 30472, 1531, 12902, 12, 43, 2851, 13,
+        51539
+      ]
+    },
+    {
+      "avg_logprob": -0.18389136918628488,
+      "compression_ratio": 1.5092250922509225,
+      "end": 694.7,
+      "id": 195,
+      "no_speech_prob": 4.115431606610542e-11,
+      "seek": 66882,
+      "start": 692.7800000000001,
+      "temperature": 0.0,
+      "text": " Question envoy\u00e9e sur franceinter.fr.",
+      "tokens": [
+        51563, 14464, 35351, 3856, 1022, 431, 719, 5106, 13, 5779, 13, 51659
+      ]
+    },
+    {
+      "avg_logprob": -0.14425910949707033,
+      "compression_ratio": 1.375,
+      "end": 701.5600000000001,
+      "id": 196,
+      "no_speech_prob": 4.327430080941497e-11,
+      "seek": 69470,
+      "start": 694.7,
+      "temperature": 0.0,
+      "text": " Quel est ce roman c\u00e9l\u00e8bre, paru en 1877, qui d\u00e9bute par cette phrase ?",
+      "tokens": [
+        50365, 43521, 871, 1769, 41362, 29064, 1462, 2672, 11, 971, 84, 465,
+        2443, 17512, 11, 1956, 36529, 1169, 971, 5550, 9535, 2506, 50708
+      ]
+    },
+    {
+      "avg_logprob": -0.14425910949707033,
+      "compression_ratio": 1.375,
+      "end": 706.86,
+      "id": 197,
+      "no_speech_prob": 4.327430080941497e-11,
+      "seek": 69470,
+      "start": 701.5600000000001,
+      "temperature": 0.0,
+      "text": " Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on.",
+      "tokens": [
+        50708, 20453, 279, 1512, 1087, 14835, 30027, 8355, 369, 725, 15750, 75,
+        317, 11, 2420, 18920, 28123, 2806, 23084, 438, 287, 6, 377, 1531, 601,
+        20725, 13, 50973
+      ]
+    },
+    {
+      "avg_logprob": -0.14425910949707033,
+      "compression_ratio": 1.375,
+      "end": 710.5400000000001,
+      "id": 198,
+      "no_speech_prob": 4.327430080941497e-11,
+      "seek": 69470,
+      "start": 708.32,
+      "temperature": 0.0,
+      "text": " On cherche le titre du roman, disons.",
+      "tokens": [
+        51046, 1282, 41644, 476, 44161, 1581, 41362, 11, 717, 892, 13, 51157
+      ]
+    },
+    {
+      "avg_logprob": -0.14425910949707033,
+      "compression_ratio": 1.375,
+      "end": 724.5600000000001,
+      "id": 199,
+      "no_speech_prob": 4.327430080941497e-11,
+      "seek": 69470,
+      "start": 721.1,
+      "temperature": 0.0,
+      "text": " Une r\u00e9ponse, une proposition sans danger ?",
+      "tokens": [51685, 16701, 40967, 11, 2251, 24830, 12177, 4330, 2506, 51858]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 724.7199999999999,
+      "id": 200,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 724.56,
+      "temperature": 0.0,
+      "text": " Non.",
+      "tokens": [50365, 8774, 13, 50373]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 725.2399999999999,
+      "id": 201,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 725.0799999999999,
+      "temperature": 0.0,
+      "text": " Non.",
+      "tokens": [50391, 8774, 13, 50399]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 731.16,
+      "id": 202,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 726.16,
+      "temperature": 0.0,
+      "text": " Une r\u00e9ponse parmi le public ici pr\u00e9sent, je vais descendre cette fois-ci, pour tendre le micro.",
+      "tokens": [
+        50445, 16701, 40967, 971, 3057, 476, 1908, 11575, 26056, 11, 1506, 9369,
+        16333, 265, 5550, 9576, 12, 537, 11, 2016, 3928, 265, 476, 4532, 13,
+        50695
+      ]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 732.3199999999999,
+      "id": 203,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 731.3199999999999,
+      "temperature": 0.0,
+      "text": " Je ne sais pas \u00e0 qui.",
+      "tokens": [50703, 2588, 408, 11757, 1736, 1531, 1956, 13, 50753]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 734.6199999999999,
+      "id": 204,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 732.8199999999999,
+      "temperature": 0.0,
+      "text": " Les bras se l\u00e8vent, quelques bras se l\u00e8vent.",
+      "tokens": [
+        50778, 6965, 19993, 369, 287, 1462, 2475, 11, 16597, 19993, 369, 287,
+        1462, 2475, 13, 50868
+      ]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 738.0999999999999,
+      "id": 205,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 734.7399999999999,
+      "temperature": 0.0,
+      "text": " Alors c'est madame qui va peut-\u00eatre nous proposer une r\u00e9ponse, la bonne r\u00e9ponse.",
+      "tokens": [
+        50874, 9946, 269, 6, 377, 5244, 529, 1956, 2773, 5977, 12, 9498, 4666,
+        7532, 260, 2251, 40967, 11, 635, 20577, 40967, 13, 51042
+      ]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 738.8199999999999,
+      "id": 206,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 738.3199999999999,
+      "temperature": 0.0,
+      "text": " Bonjour madame.",
+      "tokens": [51053, 25431, 5244, 529, 13, 51078]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 739.2199999999999,
+      "id": 207,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 738.9399999999999,
+      "temperature": 0.0,
+      "text": " Bonjour.",
+      "tokens": [51084, 25431, 13, 51098]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 740.5,
+      "id": 208,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 739.5,
+      "temperature": 0.0,
+      "text": " Quel est votre pr\u00e9nom ?",
+      "tokens": [51112, 43521, 871, 10087, 582, 46247, 2506, 51162]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 740.9399999999999,
+      "id": 209,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 740.5,
+      "temperature": 0.0,
+      "text": " Aurore.",
+      "tokens": [51162, 316, 7052, 265, 13, 51184]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 742.3399999999999,
+      "id": 210,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 741.1999999999999,
+      "temperature": 0.0,
+      "text": " O\u00f9 habitez-vous Aurore ?",
+      "tokens": [
+        51197, 422, 5035, 3025, 32049, 12, 16514, 316, 7052, 265, 2506, 51254
+      ]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 743.2399999999999,
+      "id": 211,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 742.3399999999999,
+      "temperature": 0.0,
+      "text": " Enfreville-la-Mivoie.",
+      "tokens": [
+        51254, 2193, 69, 40382, 3409, 12, 875, 12, 44, 6340, 414, 13, 51299
+      ]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 745.6999999999999,
+      "id": 212,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 743.56,
+      "temperature": 0.0,
+      "text": " C'est bien, en Frevillais donc.",
+      "tokens": [
+        51315, 383, 6, 377, 3610, 11, 465, 479, 40382, 373, 1527, 5926, 13,
+        51422
+      ]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 749.0999999999999,
+      "id": 213,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 747.1999999999999,
+      "temperature": 0.0,
+      "text": " Aurore, quelle est votre r\u00e9ponse ?",
+      "tokens": [
+        51497, 316, 7052, 265, 11, 29237, 871, 10087, 40967, 2506, 51592
+      ]
+    },
+    {
+      "avg_logprob": -0.21963950565883092,
+      "compression_ratio": 1.6006944444444444,
+      "end": 750.4399999999999,
+      "id": 214,
+      "no_speech_prob": 4.389347219024842e-11,
+      "seek": 72456,
+      "start": 749.0999999999999,
+      "temperature": 0.0,
+      "text": " Anna Karenine de Tolstoy.",
+      "tokens": [51592, 12899, 14834, 533, 368, 21402, 372, 939, 13, 51659]
+    },
+    {
+      "avg_logprob": -0.11296297498970978,
+      "compression_ratio": 1.465648854961832,
+      "end": 753.6400000000001,
+      "id": 215,
+      "no_speech_prob": 3.425612224439156e-11,
+      "seek": 75044,
+      "start": 750.44,
+      "temperature": 0.0,
+      "text": " Bravo Aurore, T-shirt France Inter, r\u00e9ponse compl\u00e8te.",
+      "tokens": [
+        50365, 28861, 316, 7052, 265, 11, 314, 12, 15313, 6190, 5751, 11, 40967,
+        1209, 22279, 13, 50525
+      ]
+    },
+    {
+      "avg_logprob": -0.11296297498970978,
+      "compression_ratio": 1.465648854961832,
+      "end": 761.5400000000001,
+      "id": 216,
+      "no_speech_prob": 3.425612224439156e-11,
+      "seek": 75044,
+      "start": 754.22,
+      "temperature": 0.0,
+      "text": " C'est en effet la premi\u00e8re phrase, l'incipite ou incipite de ce roman d'Anna Karenine,",
+      "tokens": [
+        50554, 383, 6, 377, 465, 30960, 635, 17872, 9535, 11, 287, 6, 259,
+        11371, 642, 2820, 294, 11371, 642, 368, 1769, 41362, 274, 6, 7828, 629,
+        14834, 533, 11, 50920
+      ]
+    },
+    {
+      "avg_logprob": -0.11296297498970978,
+      "compression_ratio": 1.465648854961832,
+      "end": 764.24,
+      "id": 217,
+      "no_speech_prob": 3.425612224439156e-11,
+      "seek": 75044,
+      "start": 761.6,
+      "temperature": 0.0,
+      "text": " ou plut\u00f4t le roman de L\u00e9on Tolstoy, Anna Karenine.",
+      "tokens": [
+        50923, 2820, 20856, 476, 41362, 368, 441, 526, 266, 21402, 372, 939, 11,
+        12899, 14834, 533, 13, 51055
+      ]
+    },
+    {
+      "avg_logprob": -0.11296297498970978,
+      "compression_ratio": 1.465648854961832,
+      "end": 767.7,
+      "id": 218,
+      "no_speech_prob": 3.425612224439156e-11,
+      "seek": 75044,
+      "start": 764.46,
+      "temperature": 0.0,
+      "text": " Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on.",
+      "tokens": [
+        51066, 20453, 279, 1512, 1087, 14835, 30027, 8355, 369, 725, 15750, 75,
+        317, 11, 2420, 18920, 28123, 2806, 23084, 438, 287, 6, 377, 1531, 601,
+        20725, 13, 51228
+      ]
+    },
+    {
+      "avg_logprob": -0.11296297498970978,
+      "compression_ratio": 1.465648854961832,
+      "end": 773.3800000000001,
+      "id": 219,
+      "no_speech_prob": 3.425612224439156e-11,
+      "seek": 75044,
+      "start": 768.5200000000001,
+      "temperature": 0.0,
+      "text": " Cela permet \u00e0 Benjamin Poisson, \u00e7a reste en Normandie, \u00e0 Saint-L\u00f4 de gagner 45 euros.",
+      "tokens": [
+        51269, 37348, 20696, 1531, 22231, 6165, 30472, 11, 2788, 20694, 465,
+        8702, 474, 414, 11, 1531, 12902, 12, 43, 2851, 368, 45343, 6905, 14160,
+        13, 51512
+      ]
+    },
+    {
+      "avg_logprob": -0.09392678110223067,
+      "compression_ratio": 1.6229508196721312,
+      "end": 777.28,
+      "id": 220,
+      "no_speech_prob": 3.821442814966325e-11,
+      "seek": 77338,
+      "start": 773.38,
+      "temperature": 0.0,
+      "text": " Mathilde Quetta, Aur\u00e9lie Kenney, pour vous, 60 euros.",
+      "tokens": [
+        50365, 15776, 15956, 2326, 16593, 11, 26945, 526, 6302, 8273, 2397, 11,
+        2016, 2630, 11, 4060, 14160, 13, 50560
+      ]
+    },
+    {
+      "avg_logprob": -0.09392678110223067,
+      "compression_ratio": 1.6229508196721312,
+      "end": 780.98,
+      "id": 221,
+      "no_speech_prob": 3.821442814966325e-11,
+      "seek": 77338,
+      "start": 777.46,
+      "temperature": 0.0,
+      "text": " Et ce n'est pas tout, le cahier de vacances du jeu des 1000 euros que nous vous offrons,",
+      "tokens": [
+        50569, 3790, 1769, 297, 6, 377, 1736, 3486, 11, 476, 269, 545, 811, 368,
+        2842, 2676, 1581, 16748, 730, 9714, 14160, 631, 4666, 2630, 766, 13270,
+        11, 50745
+      ]
+    },
+    {
+      "avg_logprob": -0.09392678110223067,
+      "compression_ratio": 1.6229508196721312,
+      "end": 783.2,
+      "id": 222,
+      "no_speech_prob": 3.821442814966325e-11,
+      "seek": 77338,
+      "start": 781.04,
+      "temperature": 0.0,
+      "text": " mais qui est aussi en vente en librairie, si vous voulez en profiter, n'h\u00e9sitez pas.",
+      "tokens": [
+        50748, 2420, 1956, 871, 6212, 465, 371, 1576, 465, 375, 6198, 32924, 11,
+        1511, 2630, 29072, 465, 1740, 1681, 11, 297, 6, 45587, 1736, 13, 50856
+      ]
+    },
+    {
+      "avg_logprob": -0.09392678110223067,
+      "compression_ratio": 1.6229508196721312,
+      "end": 788.6,
+      "id": 223,
+      "no_speech_prob": 3.821442814966325e-11,
+      "seek": 77338,
+      "start": 783.54,
+      "temperature": 0.0,
+      "text": " Co\u00e9dition Marabout France Inter avec 200 jeux pour se cultiver en s'amusant.",
+      "tokens": [
+        50873, 3066, 7811, 849, 2039, 21970, 6190, 5751, 4163, 2331, 35093,
+        2016, 369, 2376, 1837, 465, 262, 6, 45897, 394, 13, 51126
+      ]
+    },
+    {
+      "avg_logprob": -0.09392678110223067,
+      "compression_ratio": 1.6229508196721312,
+      "end": 791.3,
+      "id": 224,
+      "no_speech_prob": 3.821442814966325e-11,
+      "seek": 77338,
+      "start": 788.98,
+      "temperature": 0.0,
+      "text": " C'est tout \u00e0 fait \u00e7a l'esprit du jeu des 1000 euros.",
+      "tokens": [
+        51145, 383, 6, 377, 3486, 1531, 3887, 2788, 287, 6, 279, 24047, 1581,
+        16748, 730, 9714, 14160, 13, 51261
+      ]
+    },
+    {
+      "avg_logprob": -0.09392678110223067,
+      "compression_ratio": 1.6229508196721312,
+      "end": 792.52,
+      "id": 225,
+      "no_speech_prob": 3.821442814966325e-11,
+      "seek": 77338,
+      "start": 791.48,
+      "temperature": 0.0,
+      "text": " Bonne fin de semaine.",
+      "tokens": [51270, 7368, 716, 962, 368, 28681, 13, 51322]
+    },
+    {
+      "avg_logprob": -0.09392678110223067,
+      "compression_ratio": 1.6229508196721312,
+      "end": 799.2,
+      "id": 226,
+      "no_speech_prob": 3.821442814966325e-11,
+      "seek": 77338,
+      "start": 792.9399999999999,
+      "temperature": 0.0,
+      "text": " Nous nous retrouvons \u00e0 la t\u00e9l\u00e9vision pour la version t\u00e9l\u00e9 du jeu des 1000 euros sur France 3 ce week-end.",
+      "tokens": [
+        51343, 15343, 4666, 26311, 85, 892, 1531, 635, 24254, 6763, 2016, 635,
+        3037, 24254, 1581, 16748, 730, 9714, 14160, 1022, 6190, 805, 1769, 1243,
+        12, 521, 13, 51656
+      ]
+    },
+    {
+      "avg_logprob": -0.11697362503915462,
+      "compression_ratio": 1.3991596638655461,
+      "end": 804.6800000000001,
+      "id": 227,
+      "no_speech_prob": 3.0570043024757965e-11,
+      "seek": 79920,
+      "start": 799.2,
+      "temperature": 0.0,
+      "text": " Et \u00e0 la radio sur France Inter, je vous dis comme d'habitude, \u00e0 lundi, si le c\u0153ur vous en dit !",
+      "tokens": [
+        50365, 3790, 1531, 635, 6477, 1022, 6190, 5751, 11, 1506, 2630, 717,
+        5173, 274, 6, 47470, 11, 1531, 287, 997, 72, 11, 1511, 476, 43207, 2630,
+        465, 6176, 2298, 50639
+      ]
+    },
+    {
+      "avg_logprob": -0.11697362503915462,
+      "compression_ratio": 1.3991596638655461,
+      "end": 814.2800000000001,
+      "id": 228,
+      "no_speech_prob": 3.0570043024757965e-11,
+      "seek": 79920,
+      "start": 804.6800000000001,
+      "temperature": 0.0,
+      "text": " Et je vous rappelle que les prochains enregistrements en public du jeu des 1000 euros sont pr\u00e9vus en r\u00e9gion parisienne.",
+      "tokens": [
+        50639, 3790, 1506, 2630, 43736, 631, 1512, 31847, 2315, 465, 48933, 265,
+        1117, 465, 1908, 1581, 16748, 730, 9714, 14160, 4900, 11127, 85, 301,
+        465, 42669, 971, 271, 21262, 13, 51119
+      ]
+    },
+    {
+      "avg_logprob": -0.11697362503915462,
+      "compression_ratio": 1.3991596638655461,
+      "end": 822.0400000000001,
+      "id": 229,
+      "no_speech_prob": 3.0570043024757965e-11,
+      "seek": 79920,
+      "start": 814.7,
+      "temperature": 0.0,
+      "text": " \u00c0 Parmain, dans le Val-d'Oise, rendez-vous ce mardi, le 4 juin, \u00e0 17h ou \u00e0 18h30, dans la salle Jean Sarment.",
+      "tokens": [
+        51140, 19018, 3457, 49417, 11, 2680, 476, 7188, 12, 67, 6, 46, 908, 11,
+        40026, 12, 16514, 1769, 275, 38126, 11, 476, 1017, 3649, 259, 11, 1531,
+        3282, 71, 2820, 1531, 2443, 71, 3446, 11, 2680, 635, 262, 11780, 13854,
+        6894, 518, 13, 51507
+      ]
+    }
+  ],
+  "text": " Lidl, r\u00e9\u00e9lu encore et encore, meilleure cha\u00eene de magasin de l'ann\u00e9e dans la cat\u00e9gorie supermarch\u00e9. Vous avez un nouveau message. Je ne vais pas tromper ? Faut que je vous dise, c'est chaud l\u00e0. En ce moment, chez Lidl, le pain sportif \u00e9lu saveur de l'ann\u00e9e est \u00e0 1,89\u20ac. On est mal. 1,89\u20ac ? Pince \u00e7a alors. Lidl est vraiment le moins cher et vous le prouve sur lidletsmoinschers.fr. 315 grammes, 6 euros le kilo, cuits sur place dans les supermarch\u00e9s disposant d'un point chaud. Offre valable jusqu'au 4 juin. Plus d'informations sur lidl.fr. Pour votre sant\u00e9, bougez plus. France Inter Et nous restons en Seine-Maritime pour l'instant. Voici Nicolas Stoufflet sur France Inter, le jeu des 1000 euros. Chers amis, bonjour ! Dernier jour pour nous \u00e0 Anfreville, la Mivoie, c'est le nom de la commune qui se trouve en Seine-Maritime, juste \u00e0 c\u00f4t\u00e9 de Rouen, au sud imm\u00e9diat de Rouen, et sur les bords de la Seine, sur les deux rives en fait, m\u00eame si en r\u00e9alit\u00e9 les 3300 habitants habitent rive droite. Dans cette commune de la m\u00e9tropole de Rouen-Normandie, un festival des cultures urbaines se d\u00e9roule chaque ann\u00e9e sur les quais de Seine. Et son nom, c'est Tous au Quai. D'ailleurs, Tous au Quai, r\u00e9f\u00e9rence au Quai de Seine. Il invite le public \u00e0 d\u00e9ambuler sur ses quais pour admirer des artistes graffeurs \u00e0 l'\u0153uvre. Pendant deux jours, il peigne des fresques \u00e0 th\u00e8me. En fonction des ann\u00e9es, il y a des th\u00e8mes diff\u00e9rents sur les grands murs d'enceinte d'une entreprise historique bas\u00e9e \u00e0 Anfreville-la Mivoie. Autour du graphe se greffent d'autres activit\u00e9s. Une sc\u00e8ne musicale, des ateliers, des jeux, une terrasse \u00e9ph\u00e9m\u00e8re, une battle de breakdowns et de hip-hop. Tout cela est gratuit, il faut le pr\u00e9ciser, et \u00e7a se d\u00e9roule \u00e0 la fin du mois de juin. Cette ann\u00e9e, ce sera les 28 et les 29 juin. Il y aura des graffeurs, des artistes hommes et femmes. Les fresques peintes sur les murs de cette entreprise sont conserv\u00e9es au fil des \u00e9ditions. Et c'est une attraction en permanence pour les promeneurs sur les quais, pour les personnes qui profitent d'une croisi\u00e8re, sur les bateaux de croisi\u00e8re sur la Seine. Pas de comp\u00e9tition ici, mais une performance solidaire pour nos candidates du jeu. Nous allons accueillir, et nous accueillons directement d'ailleurs, Mathilde Quetta et Aur\u00e9lie Quenet. Bonjour Mathilde. Bonjour Nicolas. La reine Mathilde, c'est vous alors ? Presque. Vous habitez Petit-Covilly, vous exercez une activit\u00e9 m\u00e9dicale Mathilde. Oui, je suis m\u00e9decin de la douleur \u00e0 Rouen, \u00e0 la clinique Saint-Hilaire. Il y a un nom pour le m\u00e9tier de m\u00e9decin de la douleur ? Oui, on peut dire algologue si on veut se la jouer. Se la jouer un peu, les questions du jeu, comment appellent-on un m\u00e9decin sp\u00e9cialiste de la douleur ? En fait, c'est une discipline qui en couvre beaucoup d'autres finalement, Mathilde. Oui, \u00e7a concerne pas mal de patients parce qu'il y a plein de douleurs diff\u00e9rentes, donc c'est tr\u00e8s vari\u00e9 comme activit\u00e9 et tr\u00e8s int\u00e9ressant. Donc les patients qui viennent ou les patientes qui viennent vous disent \u00ab j'ai mal \u00e0 tel endroit \u00bb et vous remontez un petit peu les choses ? Exactement, on fait un petit peu l'historique et puis on essaye de comprendre mieux les raisons de la douleur et tous les param\u00e8tres qui peuvent l'aggraver. Mathilde, vous aimez la Normandie, vous aimez en profiter ? Beaucoup, beaucoup, exactement. Votre terrain de jeu est immense ? Ah oui, il est tr\u00e8s vert et il est magnifique. O\u00f9 allez-vous en g\u00e9n\u00e9ral quand vous vous promenez ? On a la chance d'avoir les bords de Seine, des superbes ch\u00e2teaux comme le ch\u00e2teau de Martinville, notamment les abbayes de Jumi\u00e8ges, les domaines d'Arcourt, on a vraiment l'embarras du choix. Mathilde, bienvenue au jeu, aux c\u00f4t\u00e9s d'Aur\u00e9lie Kenney. Bonjour Aur\u00e9lie. Bonjour Nicolas. Quelle est votre profession Aur\u00e9lie ? Alors je fais de la gestion de risque op\u00e9rationnel pour un organisme public, proche de l'audit interne. Ah, c'est un petit peu li\u00e9 \u00e0 l'audit interne, d'accord. Si on veut se la jouer. Oui, c'est \u00e7a, donc algologue d'un c\u00f4t\u00e9, audite interne de l'autre, c'est tr\u00e8s bien. Et vous habitez Rouen ? Oui, tout \u00e0 fait. Vous aimez, Aur\u00e9lie, la danse m\u00e9di\u00e9vale, vous pratiquez la danse m\u00e9di\u00e9vale ? Oui, je fais partie d'une association de danse m\u00e9di\u00e9vale qui s'appelle Dancerie Mondiale. Et d'ailleurs, cet apr\u00e8s-midi m\u00eame, vous allez vous produire ? Oui, je danse dans les rues de Rouen pour les f\u00eates Jeanne d'Arc. \u00c0 partir de ? \u00c0 partir de 14h, cet apr\u00e8s-midi. On ne va pas vous retenir trop longtemps alors ? Non, non, non, non. On peut venir, c'est gratuit je suppose ? C'est enti\u00e8rement gratuit, tout se passe dans les rues de Rouen, dans le centre historique, \u00e9galement du c\u00f4t\u00e9 de Saint-Sever sur la rive gauche. Donc c'est vraiment \u00e0 l'ensemble de la population et il y a beaucoup, beaucoup d'animation, beaucoup de troupes de danse, donc venez. Pour ces danses, on vous retrouve cet apr\u00e8s-midi. Aur\u00e9lie, pas toute seule, vous \u00eates combien \u00e0 peu pr\u00e8s ? Alors l\u00e0, on sera une quinzaine de danseurs pour ma troupe, mais il y a d'autres troupes aussi. \u00c7a doit \u00eatre spectaculaire. Aur\u00e9lie Kennais, Mathilde Quetta r\u00e9unie sur France Inter \u00e0 Anfreville-Lamivois. Premi\u00e8re question bleue de Laura Brunel \u00e0 Moulin-Angilbert dans la Ni\u00e8vre. Quel animal est plus connu sous le nom de Canis lupus familiaris ? Alors j'aurais peut-\u00eatre dit les choses d'une autre fa\u00e7on. Sous quel nom conna\u00eet-on mieux l'animal nomm\u00e9 Canis lupus familiaris ? Le chien ? Mais oui, c'est le chien en effet, oui, c'est le chien qu'on conna\u00eet, dont l'anc\u00eatre est le loup gris, sous esp\u00e8ce domestique du loup gris pour le chien, et donc Canis lupus familiaris. Question bleue, la deuxi\u00e8me d'aujourd'hui. Au nom de l'association Valentin A.E.I. \u00e0 la Roche-sur-Yon. Fils de Louis XIII et d'Anne d'Autriche, \u00e9galement fr\u00e8re de Louis XIV, Philippe de France, duc d'Orl\u00e9ans, avait un surnom \u00e0 la cour, un titre disons, lequel ? Fils de Louis XIII et d'Anne d'Autriche, fr\u00e8re de Louis XIV, Philippe de France, duc d'Orl\u00e9ans, avait un surnom \u00e0 la cour, lequel ? Philippe d'Orl\u00e9ans. Monsieur. On l'appelait, on le surnommait, c'\u00e9tait m\u00eame un titre. Monsieur. C'\u00e9tait plus qu'un surnom, d'ailleurs le titre Monsieur. Bonne r\u00e9ponse Aur\u00e9lie. Et Mathilde. Sous l'Ancien R\u00e9gime, Monsieur \u00e9tait un titre donn\u00e9 aux fr\u00e8res puis-n\u00e9s du roi, donc puis-n\u00e9s, n\u00e9s juste apr\u00e8s le roi. Monsieur. C'\u00e9tait le cas de Philippe de France, Philippe d'Orl\u00e9ans. Question bleue de Christine Beck, \u00e0 Pignan dans les Rots. Dans quel d\u00e9partement se trouve l'\u00e9glise abbatiale Sainte-Foy de Conques ? Je ne sais pas, le Finist\u00e8re ? Le Finist\u00e8re. Or et Loire ? L'Or et Loire non plus. C\u00f4te d'Or ? Pas la C\u00f4te d'Or. \u00c9glise abbatiale de Conques. Allez-y. Pyr\u00e9n\u00e9es orientales ? Un tour de France. Les Pyr\u00e9n\u00e9es orientales, non. Haute-Savoie ? Pas la Haute-Savoie. Question repos\u00e9e tout \u00e0 l'heure. Je rappelle qu'il faudra trouver le d\u00e9partement, le nom du d\u00e9partement, dans lequel est situ\u00e9e l'\u00e9glise abbatiale Sainte-Foy de Conques, avec des vitraux c\u00e9l\u00e8bres. Je poursuis l'\u00e9mission. Nous sommes ensemble sur France Inter pour continuer \u00e0 jouer aux c\u00f4t\u00e9s de Mathilde et d'Aur\u00e9lie en r\u00e9pondant \u00e0 cette question blanche. Dany Hu\u00e9bert, qui habite Nantes, quel personnage de bande dessin\u00e9e cr\u00e9\u00e9 en 1934 par Andr\u00e9 Dax est connu pour poss\u00e9der un seul cheveu dress\u00e9 en forme de point d'interrogation sur la t\u00eate ? Titeuf ? Ce n'est pas Titeuf. Alors, 1934, Andr\u00e9 Dax. Point d'interrogation sur la t\u00eate. Des lunettes rondes. C'est un nom assez connu, parce qu'on reprend ce nom pour d\u00e9signer un type de personne, disons. Un nom qui ne vous revient pas, visiblement. Autre question blanche d'aujourd'hui. Envoy\u00e9e sur France Inter.fr par Val\u00e9rie Ringenot de Chor\u00eat dans le d\u00e9partement des Deux-S\u00e8vres. Quel artiste est connu pour sa s\u00e9rie Campbell's Soap Cans ? Andy Warhol. Sans h\u00e9siter, l\u00e0, bravo. Andy Warhol. Oeuvre de 1962, ensemble de 32 toiles, repr\u00e9sentant chacune une bo\u00eete de conserve, une bo\u00eete de soupe, Campbell's Soap Cans. Andy Warhol. La question rouge d'aujourd'hui, de Benjamin Poisson \u00e0 Saint-L\u00f4 dans la Manche, \u00e9galement en r\u00e9gion Normandie. Quel est ce roman paru en 1877, d\u00e9butant par ses mots ? Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on. C'est le d\u00e9but de ce roman dont il faut trouver le nom. 1877. Ce n'est pas un roman fran\u00e7ais, mais disons en traduction fran\u00e7aise, il commence par Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on. Auteur c\u00e9l\u00e8bre du 19e, roman fameux, question repos\u00e9e, puisque nous arrivons maintenant, Mathilde et Aur\u00e9lie, dans la deuxi\u00e8me partie du jeu sur France Inter. D'abord, reprenons cette question bleue de Christine Beck \u00e0 Pignan dans l'H\u00e9rault. Dans quel d\u00e9partement se trouve l'\u00e9glise abbatiale Sainte-Foy de Conques ? Une proposition, on arrive au bout des 15 secondes, pardon de vous presser. Dans la Manche. Ce n'est pas dans la Manche, vous avez tent\u00e9 le d\u00e9partement de la Manche. Cette \u00e9glise abbatiale se situe dans le d\u00e9partement de l'Aveyron, Conques dans l'Aveyron, avec les vitraux de Pierre Soulages. Eh oui, les vitraux de Pierre Soulages qui ornent cette magnifique \u00e9glise de Conques, cette \u00e9glise abbatiale de Conques, dans le d\u00e9partement de l'Aveyron. Christine Beck \u00e0 Pignan dans l'H\u00e9rault re\u00e7oit 15 euros, car il s'agissait d'une question bleue. Autre question blanche, cette fois-ci, d'Annie Hu\u00e9bert de Nantes. Quel est le nom de ce personnage de bande dessin\u00e9e cr\u00e9\u00e9 en 1934 par Andr\u00e9 Dex, connu pour poss\u00e9der un seul cheveu dress\u00e9 en forme de point d'interrogation sur sa t\u00eate et des lunettes rondes ? Aventures qui sont souvent en courte, avec des blagues bien gentilles. Plus de 13 000 aventures pendant pr\u00e8s de 60 ans d'ailleurs. Quel est ce personnage ? Une id\u00e9e ? Une proposition ? Vite ! Non, pas de proposition. On reste sur la derni\u00e8re note du m\u00e9tallophone et je vais tendre le micro \u00e0 une personne qui va courir tr\u00e8s tr\u00e8s vite pour me rejoindre devant la sc\u00e8ne, qui veut venir. C'est madame qui vient, qui court, ah bravo ! Oh l\u00e0 l\u00e0, c'est aussi \u00e7a, le jeu des 1000 euros, on court pour un t-shirt. Bonjour madame, quel est votre pr\u00e9nom ? Bonjour Marie, Nimbus. Le professeur Nimbus, Marie. T-shirt France Inter pour vous. Professeur Nimbus, c'est d'ailleurs un nom qui d\u00e9signe aujourd'hui un scientifique un peu farfelu ou distrait. Professeur Nimbus, s\u00e9rie publi\u00e9e dans la presse fran\u00e7aise cr\u00e9\u00e9e en 1934 par Andr\u00e9 Dex. Question rouge repos\u00e9e \u00e0 Mathilde Quetta et Aur\u00e9lie Kenney. Question de Benjamin Poisson \u00e0 Saint-L\u00f4. Question envoy\u00e9e sur franceinter.fr. Quel est ce roman c\u00e9l\u00e8bre, paru en 1877, qui d\u00e9bute par cette phrase ? Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on. On cherche le titre du roman, disons. Une r\u00e9ponse, une proposition sans danger ? Non. Non. Une r\u00e9ponse parmi le public ici pr\u00e9sent, je vais descendre cette fois-ci, pour tendre le micro. Je ne sais pas \u00e0 qui. Les bras se l\u00e8vent, quelques bras se l\u00e8vent. Alors c'est madame qui va peut-\u00eatre nous proposer une r\u00e9ponse, la bonne r\u00e9ponse. Bonjour madame. Bonjour. Quel est votre pr\u00e9nom ? Aurore. O\u00f9 habitez-vous Aurore ? Enfreville-la-Mivoie. C'est bien, en Frevillais donc. Aurore, quelle est votre r\u00e9ponse ? Anna Karenine de Tolstoy. Bravo Aurore, T-shirt France Inter, r\u00e9ponse compl\u00e8te. C'est en effet la premi\u00e8re phrase, l'incipite ou incipite de ce roman d'Anna Karenine, ou plut\u00f4t le roman de L\u00e9on Tolstoy, Anna Karenine. Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est \u00e0 sa fa\u00e7on. Cela permet \u00e0 Benjamin Poisson, \u00e7a reste en Normandie, \u00e0 Saint-L\u00f4 de gagner 45 euros. Mathilde Quetta, Aur\u00e9lie Kenney, pour vous, 60 euros. Et ce n'est pas tout, le cahier de vacances du jeu des 1000 euros que nous vous offrons, mais qui est aussi en vente en librairie, si vous voulez en profiter, n'h\u00e9sitez pas. Co\u00e9dition Marabout France Inter avec 200 jeux pour se cultiver en s'amusant. C'est tout \u00e0 fait \u00e7a l'esprit du jeu des 1000 euros. Bonne fin de semaine. Nous nous retrouvons \u00e0 la t\u00e9l\u00e9vision pour la version t\u00e9l\u00e9 du jeu des 1000 euros sur France 3 ce week-end. Et \u00e0 la radio sur France Inter, je vous dis comme d'habitude, \u00e0 lundi, si le c\u0153ur vous en dit ! Et je vous rappelle que les prochains enregistrements en public du jeu des 1000 euros sont pr\u00e9vus en r\u00e9gion parisienne. \u00c0 Parmain, dans le Val-d'Oise, rendez-vous ce mardi, le 4 juin, \u00e0 17h ou \u00e0 18h30, dans la salle Jean Sarment."
+}
