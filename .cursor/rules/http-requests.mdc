@@ -1,0 +1,107 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+The `@effect/platform/HttpClient*` modules provide a way to send HTTP requests,
+handle responses, and abstract over the differences between platforms.
+
+The `HttpClient` interface has a set of methods for sending requests:
+
+- `.execute` - takes a `HttpClientRequest` and returns a `HttpClientResponse`
+- `.{get, del, head, options, patch, post, put}` - convenience methods for creating a request and
+  executing it in one step
+
+  **Example: Retrieving JSON Data (GET)**
+
+```ts
+import { FetchHttpClient, HttpClient } from "@effect/platform"
+import { Effect } from "effect"
+
+const program = Effect.gen(function* () {
+  // Access HttpClient
+  const client = yield* HttpClient.HttpClient
+
+  // Create and execute a GET request
+  const response = yield* client.get(
+    "https://jsonplaceholder.typicode.com/posts/1"
+  )
+
+  const json = yield* response.json
+
+  console.log(json)
+}).pipe(
+  // Provide the HttpClient
+  Effect.provide(FetchHttpClient.layer)
+)
+
+Effect.runPromise(program)
+/*
+Output:
+{
+  userId: 1,
+  id: 1,
+  title: 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit',
+  body: 'quia et suscipit\n' +
+    'suscipit recusandae consequuntur expedita et cum\n' +
+    'reprehenderit molestiae ut ut quas totam\n' +
+    'nostrum rerum est autem sunt rem eveniet architecto'
+}
+*/
+```
+
+**Example: Retrieving JSON Data with accessor apis (GET)**
+
+The `HttpClient` module also provides a set of accessor apis that allow you to
+easily send requests without first accessing the `HttpClient` service.
+
+Below is an example of using the `get` accessor api to send a GET request:
+
+(The following examples will continue to use the `HttpClient` service approach).
+
+```ts
+import { FetchHttpClient, HttpClient } from "@effect/platform"
+import { Effect } from "effect"
+
+const program = HttpClient.get(
+  "https://jsonplaceholder.typicode.com/posts/1"
+).pipe(
+  Effect.andThen((response) => response.json),
+  Effect.provide(FetchHttpClient.layer)
+)
+
+Effect.runPromise(program)
+/*
+Output:
+{
+  userId: 1,
+  id: 1,
+  title: 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit',
+  body: 'quia et suscipit\n' +
+    'suscipit recusandae consequuntur expedita et cum\n' +
+    'reprehenderit molestiae ut ut quas totam\n' +
+    'nostrum rerum est autem sunt rem eveniet architecto'
+}
+*/
+```
+
+**Operations Summary**
+
+| Operation                | Description                                                                             |
+| ------------------------ | --------------------------------------------------------------------------------------- |
+| `get`,`post`,`put`...    | Send a request without first accessing the `HttpClient` service.                        |
+| `filterOrElse`           | Filters the result of a response, or runs an alternative effect if the predicate fails. |
+| `filterOrFail`           | Filters the result of a response, or throws an error if the predicate fails.            |
+| `filterStatus`           | Filters responses by HTTP status code.                                                  |
+| `filterStatusOk`         | Filters responses that return a 2xx status code.                                        |
+| `followRedirects`        | Follows HTTP redirects up to a specified number of times.                               |
+| `mapRequest`             | Appends a transformation of the request object before sending it.                       |
+| `mapRequestEffect`       | Appends an effectful transformation of the request object before sending it.            |
+| `mapRequestInput`        | Prepends a transformation of the request object before sending it.                      |
+| `mapRequestInputEffect`  | Prepends an effectful transformation of the request object before sending it.           |
+| `retry`                  | Retries the request based on a provided schedule or policy.                             |
+| `tap`                    | Performs an additional effect after a successful request.                               |
+| `tapRequest`             | Performs an additional effect on the request before sending it.                         |
+| `withCookiesRef`         | Associates a `Ref` of cookies with the client for handling cookies across requests.     |
+| `withTracerDisabledWhen` | Disables tracing for specific requests based on a provided predicate.                   |
+| `withTracerPropagation`  | Enables or disables tracing propagation for the request.                                |
