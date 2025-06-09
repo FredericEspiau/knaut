@@ -3,7 +3,7 @@
     "composite": true,
     "erasableSyntaxOnly": true,
     "exactOptionalPropertyTypes": true,
-    "isolatedDeclarations": true,
+    "isolatedDeclarations": false,
     "lib": ["ES2024"],
     "module": "NodeNext",
     "moduleDetection": "force",

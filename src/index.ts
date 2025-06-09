@@ -1,6 +1,6 @@
-import { FileSystem } from "@effect/platform";
+import { FetchHttpClient, FileSystem } from "@effect/platform";
 import { NodeContext } from "@effect/platform-node";
-import { Effect } from "effect";
+import { Effect, Layer } from "effect";
 
 import { download } from "./download.js";
 import { fetchRss } from "./fetch-rss.js";
@@ -16,6 +16,8 @@ const program = Effect.gen(function* () {
   const fs = yield* FileSystem.FileSystem;
 
   yield* fs.writeFile("first.mp3", firstMp3);
-}).pipe(Effect.provide(NodeContext.layer));
+}).pipe(
+  Effect.provide(Layer.mergeAll(FetchHttpClient.layer, NodeContext.layer)),
+);
 
 void Effect.runPromise(program);
