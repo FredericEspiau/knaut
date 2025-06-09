@@ -1,8 +1,8 @@
 {
   "dependencies": {
-    "@effect/platform": "0.84.8",
-    "@effect/platform-node": "0.85.7",
-    "effect": "3.16.4",
+    "@effect/platform": "0.84.9",
+    "@effect/platform-node": "0.85.11",
+    "effect": "3.16.5",
     "htmlparser2": "10.0.0"
   },
   "devDependencies": {
@@ -17,7 +17,7 @@
     "eslint-plugin-n": "17.19.0",
     "eslint-plugin-perfectionist": "4.14.0",
     "eslint-plugin-promise": "7.2.1",
-    "eslint-plugin-regexp": "2.8.0",
+    "eslint-plugin-regexp": "2.9.0",
     "eslint-plugin-security": "3.0.1",
     "eslint-plugin-sonarjs": "3.0.2",
     "eslint-plugin-unicorn": "59.0.1",
@@ -32,7 +32,7 @@
   "keywords": [],
   "license": "MIT",
   "name": "knaut",
-  "packageManager": "pnpm@10.11.1+sha512.e519b9f7639869dc8d5c3c5dfef73b3f091094b0a006d7317353c72b124e80e1afd429732e28705ad6bfa1ee879c1fce46c128ccebd3192101f43dd67c667912",
+  "packageManager": "pnpm@10.12.1+sha512.f0dda8580f0ee9481c5c79a1d927b9164f2c478e90992ad268bbb2465a736984391d6333d2c327913578b2804af33474ca554ba29c04a8b13060a717675ae3ac",
   "scripts": {
     "clean": "rm -rf node_modules pnpm-lock.yaml && pnpm i",
     "dev": "tsx watch src/index.ts",
