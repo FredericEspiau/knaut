@@ -2,7 +2,7 @@
   "dependencies": {
     "@effect/platform": "0.84.9",
     "@effect/platform-node": "0.85.11",
-    "effect": "3.16.5",
+    "effect": "3.20.0",
     "htmlparser2": "10.0.0"
   },
   "devDependencies": {
